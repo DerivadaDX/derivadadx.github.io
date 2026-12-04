@@ -3,8 +3,14 @@
   "version": "1.1.0",
   "description": "Mi sitio web personal.",
   "private": true,
+  "repository": "https://github.com/DerivadaDX/derivadadx.github.io",
   "scripts": {
     "version": "commit-and-tag-version --skip.commit=true --skip.tag=true"
+  },
+  "commit-and-tag-version": {
+    "commitUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/commit/{{hash}}",
+    "compareUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/compare/{{previousTag}}...{{currentTag}}",
+    "issueUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/issues/{{id}}"
   },
   "devDependencies": {
     "commit-and-tag-version": "^13.0.0"

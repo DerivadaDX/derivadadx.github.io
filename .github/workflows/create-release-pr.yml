@@ -101,6 +101,11 @@ jobs:
             --title "chore(release): v${RELEASE_VERSION}" \
             --body "Release v${RELEASE_VERSION}")"
 
-          gh pr merge "${pr_url}" --auto --squash
+          # Sin checks requeridos el PR ya es mergeable y GitHub rechaza el auto-merge,
+          # así que en ese caso se mergea directamente.
+          if ! gh pr merge "${pr_url}" --auto --squash; then
+            echo "No se pudo habilitar el auto-merge; se mergea directamente" >&2
+            gh pr merge "${pr_url}" --squash
+          fi
 
           echo "url=${pr_url}" >> "${GITHUB_OUTPUT}"
