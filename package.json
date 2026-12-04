@@ -1,7 +1,7 @@
 {
   "name": "derivadadx.github.io",
   "version": "1.0.0",
-  "description": "Sitio web personal de DerivadaDX.",
+  "description": "Mi sitio web personal.",
   "private": true,
   "scripts": {
     "version": "commit-and-tag-version --skip.commit=true --skip.tag=true"
