@@ -14,14 +14,6 @@ document.languageService.locales = [
 		`
 	},
 	{
-		id: 'main_slide-lead',
-		text: `<strong>Casi se me olvida!</strong>`
-	},
-	{
-		id: 'main_slide-conclusion',
-		text: `Dale un vistazo a este juego de Android que programé hace un tiempo:`
-	},
-	{
 		id: 'secondary_slide-description',
 		text: `Enlaces de interés`
 	},
