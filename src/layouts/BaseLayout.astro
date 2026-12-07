@@ -1,16 +1,48 @@
 ---
-import { languageNames, locales, type Locale } from "../i18n";
+import "../styles/global.css";
+import { contact, defaultLocale, localizePath, locales, ogLocales, ui, type Locale } from "../i18n";
 
 interface Props {
   locale: Locale;
-  title: string;
+  /** Ruta independiente del idioma, por ejemplo `/about/`. */
+  path: string;
+  /** Título de la página; se omite en el inicio. */
+  title?: string;
   description: string;
-  /** Ruta equivalente de esta página en cada idioma. */
-  alternates: Record<Locale, string>;
+  ogType?: "website" | "article";
+  /** Si es falso, la página no declara equivalentes en otros idiomas (por ejemplo, la página 404). */
+  alternates?: boolean;
+  /**
+   * Idiomas en los que existe esta página. Por defecto, todos. Para los idiomas que faltan, el selector de idioma lleva
+   * a `fallbackPath` en ese idioma.
+   */
+  availableIn?: readonly Locale[];
+  fallbackPath?: string;
 }
 
-const { locale, title, description, alternates } = Astro.props;
-const canonical = new URL(alternates[locale], Astro.site);
+const {
+  locale,
+  path,
+  title,
+  description,
+  ogType = "website",
+  alternates = true,
+  availableIn = locales,
+  fallbackPath = "/",
+} = Astro.props;
+const t = ui[locale];
+const siteName = "DerivadaDX";
+const fullTitle = title ? `${title} · ${siteName}` : siteName;
+const canonical = new URL(localizePath(path, locale), Astro.site);
+const otherLocales = locales.filter((other) => other !== locale);
+const translations = availableIn.filter((available) => available !== locale);
+const languageLinkPath = (other: Locale) => localizePath(translations.includes(other) ? path : fallbackPath, other);
+const currentPath = localizePath(path, locale);
+
+const navItems = [
+  { label: t.projects, href: localizePath("/projects/", locale) },
+  { label: t.about, href: localizePath("/about/", locale) },
+];
 ---
 
 <!doctype html>
@@ -18,33 +50,77 @@ const canonical = new URL(alternates[locale], Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {locales.map((alternateLocale) => (
-      <link rel="alternate" hreflang={alternateLocale} href={new URL(alternates[alternateLocale], Astro.site)} />
-    ))}
+    {alternates &&
+      translations.length > 0 &&
+      [locale, ...translations].map((alternate) => (
+        <link rel="alternate" hreflang={alternate} href={new URL(localizePath(path, alternate), Astro.site)} />
+      ))}
+    {alternates && translations.length > 0 && availableIn.includes(defaultLocale) && (
+      <link rel="alternate" hreflang="x-default" href={new URL(localizePath(path, defaultLocale), Astro.site)} />
+    )}
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={title ?? siteName} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={ogLocales[locale]} />
+    {alternates && translations.map((other) => <meta property="og:locale:alternate" content={ogLocales[other]} />)}
+    <meta name="twitter:card" content="summary" />
   </head>
   <body>
-    <header>
-      <nav aria-label={locale === "es" ? "Idioma" : "Language"}>
+    <a class="skip-link" href="#content">
+      {t.skipToContent}
+    </a>
+    <header class="site-header">
+      <a class="site-name" href={localizePath("/", locale)}>
+        {siteName}
+      </a>
+      <nav aria-label={t.mainNav}>
         <ul>
-          {locales.map((alternateLocale) => (
+          {navItems.map((item) => (
             <li>
-              {alternateLocale === locale ? (
-                <span aria-current="page">{languageNames[alternateLocale]}</span>
-              ) : (
-                <a href={alternates[alternateLocale]} hreflang={alternateLocale} lang={alternateLocale}>
-                  {languageNames[alternateLocale]}
-                </a>
-              )}
+              <a href={item.href} aria-current={currentPath === item.href ? "page" : undefined}>
+                {item.label}
+              </a>
             </li>
           ))}
         </ul>
       </nav>
+      {alternates && (
+        <nav aria-label={t.languageNav} class="language-nav">
+          <ul>
+            {otherLocales.map((other) => (
+              <li>
+                <a href={languageLinkPath(other)} hreflang={other} lang={other} title={ui[other].switchTo}>
+                  {ui[other].languageName}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
     </header>
-    <main>
+    <main id="content" tabindex="-1">
       <slot />
     </main>
+    <footer class="site-footer">
+      <h2 class="visually-hidden">{t.contact}</h2>
+      <ul>
+        <li>
+          <a href={`mailto:${contact.email}`}>{contact.email}</a>
+        </li>
+        <li>
+          <a href={contact.github}>GitHub</a>
+        </li>
+        <li>
+          <a href={contact.linkedin}>LinkedIn</a>
+        </li>
+      </ul>
+    </footer>
   </body>
 </html>

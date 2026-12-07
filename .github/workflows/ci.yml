@@ -43,3 +43,6 @@ jobs:
 
       - name: Check internal links
         run: npm run lint:links
+
+      - name: Check accessibility
+        run: npm run lint:a11y

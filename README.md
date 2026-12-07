@@ -18,28 +18,41 @@ npm run dev
 
 El servidor de desarrollo queda disponible en `http://localhost:4321`.
 
-| Comando           | Qué hace                                                                    |
-| ----------------- | --------------------------------------------------------------------------- |
-| `npm run dev`     | Levanta el servidor de desarrollo.                                          |
-| `npm run build`   | Genera el sitio en `dist/`.                                                 |
-| `npm run preview` | Sirve localmente el sitio generado.                                         |
-| `npm run format`  | Formatea el código con Prettier.                                            |
-| `npm run verify`  | Corre todos los checks de CI: formato, tipos, build, HTML y links internos. |
+| Comando           | Qué hace                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------ |
+| `npm run dev`     | Levanta el servidor de desarrollo.                                                         |
+| `npm run build`   | Genera el sitio en `dist/`.                                                                |
+| `npm run preview` | Sirve localmente el sitio generado.                                                        |
+| `npm run format`  | Formatea el código con Prettier.                                                           |
+| `npm run verify`  | Corre todos los checks de CI: formato, tipos, build, HTML, links internos y accesibilidad. |
 
 ## Estructura
 
 ```text
 src/
-  i18n.ts          Idiomas disponibles y rutas equivalentes entre ellos.
-  layouts/         Layout base: idioma, metadatos y selector de idioma.
-  pages/           Páginas en español; las de inglés están en pages/en/.
-.github/workflows/ CI, releases y deploy.
+  content/           Textos en Markdown: "Sobre mí" y proyectos, un archivo por idioma.
+  components/        Páginas parametrizadas por idioma.
+  layouts/           Layout base: idioma, metadatos, navegación y pie.
+  pages/             Rutas en español; las de inglés están en pages/en/.
+  styles/            Estilos globales.
+  i18n.ts            Idiomas, rutas y textos de la interfaz.
+  content.config.ts  Esquema de las colecciones de contenido.
+public/              Archivos que se copian tal cual (robots.txt).
+tools/               Scripts de verificación.
+.github/workflows/   CI, releases y deploy.
 ```
+
+## Agregar un proyecto
+
+Crear `src/content/projects/es/<slug>.md` y, si hay versión en inglés, `src/content/projects/en/<slug>.md`, con `title`,
+`summary`, `order` y `links` en el frontmatter. La página del proyecto y su entrada en el listado se generan solas; si
+falta una de las versiones, el selector de idioma lleva al listado de proyectos del otro idioma.
 
 ## Calidad
 
 Cada pull request y cada push a `main` corren el workflow `CI`, que verifica el formato, los tipos, el build, la validez
-del HTML generado y que no haya links internos rotos. El check es obligatorio para mergear en `main`.
+del HTML generado, que no haya links internos rotos y la accesibilidad (WCAG 2 AA) de cada página. El check es
+obligatorio para mergear en `main`.
 
 ## Releases y deploy
 

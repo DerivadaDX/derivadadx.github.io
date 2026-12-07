@@ -17,8 +17,9 @@
     "format:check": "prettier --check .",
     "lint:html": "html-validate \"dist/**/*.html\"",
     "lint:links": "linkinator dist --recurse --skip \"^https?://(?!(localhost|127\\.0\\.0\\.1)[:/])\" --verbosity info",
-    "verify": "npm run format:check && npm run check && npm run build && npm run lint:html && npm run lint:links",
-    "version": "commit-and-tag-version --skip.commit=true --skip.tag=true"
+    "verify": "npm run format:check && npm run check && npm run build && npm run lint:html && npm run lint:links && npm run lint:a11y",
+    "version": "commit-and-tag-version --skip.commit=true --skip.tag=true",
+    "lint:a11y": "node tools/check-a11y.mjs"
   },
   "commit-and-tag-version": {
     "commitUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/commit/{{hash}}",
@@ -30,6 +31,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.7",
     "astro": "^7.4.14",
     "typescript": "^6.0.3"
   },
@@ -37,7 +39,11 @@
     "commit-and-tag-version": "^13.0.0",
     "html-validate": "^11.27.0",
     "linkinator": "^8.1.0",
+    "pa11y-ci": "^5.0.0",
     "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2"
+  },
+  "allowScripts": {
+    "puppeteer@25.19.0": true
   }
 }
