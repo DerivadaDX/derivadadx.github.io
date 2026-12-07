@@ -58,15 +58,31 @@ jobs:
 
           echo "tag=${tag}" >> "${GITHUB_OUTPUT}"
 
-      - name: Build site
+      - name: Checkout release
         env:
           RELEASE_TAG: ${{ steps.release.outputs.tag }}
         shell: bash
         run: |
           set -euo pipefail
 
-          mkdir -p _site
-          git archive "${RELEASE_TAG}" index.html assets library locale scripts styles | tar -x -C _site
+          git checkout --detach "refs/tags/${RELEASE_TAG}"
+
+          if [[ ! -f astro.config.mjs ]]; then
+            echo "El tag ${RELEASE_TAG} no contiene el sitio en Astro y no puede publicarse con este workflow" >&2
+            exit 1
+          fi
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build site
+        run: npm run build
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -74,7 +90,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: dist
 
       - name: Deploy
         id: deployment
