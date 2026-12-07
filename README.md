@@ -33,7 +33,7 @@ src/
   content/           Textos en Markdown: "Sobre mí" y proyectos, un archivo por idioma.
   components/        Páginas parametrizadas por idioma.
   layouts/           Layout base: idioma, metadatos, navegación y pie.
-  pages/             Rutas en español; las de inglés están en pages/en/.
+  pages/             Rutas en español, las de inglés están en pages/en/.
   styles/            Estilos globales.
   i18n.ts            Idiomas, rutas y textos de la interfaz.
   content.config.ts  Esquema de las colecciones de contenido.
@@ -51,7 +51,7 @@ correrlo si cambian el logo, los colores o la descripción del inicio.
 ## Agregar un proyecto
 
 Crear `src/content/projects/es/<slug>.md` y, si hay versión en inglés, `src/content/projects/en/<slug>.md`, con `title`,
-`summary`, `order` y `links` en el frontmatter. La página del proyecto y su entrada en el listado se generan solas; si
+`summary`, `order` y `links` en el frontmatter. La página del proyecto y su entrada en el listado se generan solas. Si
 falta una de las versiones, el selector de idioma lleva al listado de proyectos del otro idioma.
 
 ## Calidad
