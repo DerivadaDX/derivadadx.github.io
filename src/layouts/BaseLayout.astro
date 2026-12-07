@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import Logo from "../components/Logo.astro";
 import { contact, defaultLocale, localizePath, locales, ogLocales, ui, type Locale } from "../i18n";
 
 interface Props {
@@ -38,6 +39,7 @@ const otherLocales = locales.filter((other) => other !== locale);
 const translations = availableIn.filter((available) => available !== locale);
 const languageLinkPath = (other: Locale) => localizePath(translations.includes(other) ? path : fallbackPath, other);
 const currentPath = localizePath(path, locale);
+const ogImage = new URL(`/og/${locale}.png`, Astro.site);
 
 const navItems = [
   { label: t.projects, href: localizePath("/projects/", locale) },
@@ -62,6 +64,11 @@ const navItems = [
       <link rel="alternate" hreflang="x-default" href={new URL(localizePath(path, defaultLocale), Astro.site)} />
     )}
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#111317" />
+    <link rel="preload" href="/fonts/newcm10-book.woff2" as="font" type="font/woff2" crossorigin />
 
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={title ?? siteName} />
@@ -70,57 +77,71 @@ const navItems = [
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocales[locale]} />
     {alternates && translations.map((other) => <meta property="og:locale:alternate" content={ogLocales[other]} />)}
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <a class="skip-link" href="#content">
       {t.skipToContent}
     </a>
-    <header class="site-header">
-      <a class="site-name" href={localizePath("/", locale)}>
-        {siteName}
-      </a>
-      <nav aria-label={t.mainNav}>
-        <ul>
-          {navItems.map((item) => (
-            <li>
-              <a href={item.href} aria-current={currentPath === item.href ? "page" : undefined}>
-                {item.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-      {alternates && (
-        <nav aria-label={t.languageNav} class="language-nav">
+    <div class="page">
+      <header class="site-header card">
+        <a class="site-brand" href={localizePath("/", locale)}>
+          <Logo />
+          {siteName}
+        </a>
+        <nav aria-label={t.mainNav}>
           <ul>
-            {otherLocales.map((other) => (
+            {navItems.map((item) => (
               <li>
-                <a href={languageLinkPath(other)} hreflang={other} lang={other} title={ui[other].switchTo}>
-                  {ui[other].languageName}
+                <a class="pill" href={item.href} aria-current={currentPath === item.href ? "page" : undefined}>
+                  {item.label}
                 </a>
               </li>
             ))}
           </ul>
         </nav>
-      )}
-    </header>
-    <main id="content" tabindex="-1">
-      <slot />
-    </main>
-    <footer class="site-footer">
-      <h2 class="visually-hidden">{t.contact}</h2>
-      <ul>
-        <li>
-          <a href={`mailto:${contact.email}`}>{contact.email}</a>
-        </li>
-        <li>
-          <a href={contact.github}>GitHub</a>
-        </li>
-        <li>
-          <a href={contact.linkedin}>LinkedIn</a>
-        </li>
-      </ul>
-    </footer>
+        {alternates && (
+          <nav aria-label={t.languageNav}>
+            <ul>
+              {otherLocales.map((other) => (
+                <li>
+                  <a
+                    class="pill language"
+                    href={languageLinkPath(other)}
+                    hreflang={other}
+                    lang={other}
+                    title={ui[other].switchTo}
+                  >
+                    {ui[other].languageName}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+      </header>
+      <main id="content" class="card" tabindex="-1">
+        <slot />
+      </main>
+      <footer class="site-footer card">
+        <h2 class="visually-hidden">{t.contact}</h2>
+        <ul>
+          <li>
+            <a href={`mailto:${contact.email}`}>{contact.email}</a>
+          </li>
+          <li>
+            <a href={contact.github}>GitHub</a>
+          </li>
+          <li>
+            <a href={contact.linkedin}>LinkedIn</a>
+          </li>
+        </ul>
+      </footer>
+    </div>
   </body>
 </html>

@@ -37,10 +37,16 @@ src/
   styles/            Estilos globales.
   i18n.ts            Idiomas, rutas y textos de la interfaz.
   content.config.ts  Esquema de las colecciones de contenido.
-public/              Archivos que se copian tal cual (robots.txt).
+public/              Archivos que se copian tal cual: fuentes, favicon, imágenes de vista previa y robots.txt.
 tools/               Scripts de verificación.
 .github/workflows/   CI, releases y deploy.
 ```
+
+## Imágenes generadas
+
+Las imágenes de vista previa de links (`public/og/<idioma>.png`) y el ícono para iOS (`public/apple-touch-icon.png`) se
+generan a partir del logo y la tipografía con `node tools/render-images.mjs`, que requiere Firefox. Hay que volver a
+correrlo si cambian el logo, los colores o la descripción del inicio.
 
 ## Agregar un proyecto
 

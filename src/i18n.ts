@@ -39,6 +39,7 @@ export const ui = {
     contact: "Contacto",
     email: "Correo",
     switchTo: "Ver en español",
+    ogImageAlt: "Logo de DerivadaDX junto a la descripción del sitio",
   },
   en: {
     languageName: "English",
@@ -51,5 +52,6 @@ export const ui = {
     contact: "Contact",
     email: "Email",
     switchTo: "View in English",
+    ogImageAlt: "DerivadaDX logo next to the site description",
   },
 } satisfies Record<Locale, Record<string, string>>;

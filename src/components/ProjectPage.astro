@@ -27,7 +27,7 @@ const availableIn = (await getCollection("projects", (entry) => projectSlug(entr
   availableIn={availableIn}
   fallbackPath="/projects/"
 >
-  <p class="muted">
+  <p class="breadcrumb">
     <a href={localizePath("/projects/", locale)}>{t.projects}</a>
   </p>
   <h1>{project.data.title}</h1>
