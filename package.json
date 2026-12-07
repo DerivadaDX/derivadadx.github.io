@@ -10,9 +10,13 @@
   "commit-and-tag-version": {
     "commitUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/commit/{{hash}}",
     "compareUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/compare/{{previousTag}}...{{currentTag}}",
-    "issueUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/issues/{{id}}"
+    "issueUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/issues/{{id}}",
+    "scripts": {
+      "postchangelog": "prettier --write CHANGELOG.md"
+    }
   },
   "devDependencies": {
-    "commit-and-tag-version": "^13.0.0"
+    "commit-and-tag-version": "^13.0.0",
+    "prettier": "^3.10.2"
   }
 }
