@@ -6,8 +6,8 @@ order: 1
 links:
   - label: Code on GitHub
     url: https://github.com/DerivadaDX/CakeCuttingCLI
-  - label: Paper (SIIIO 2025, in Spanish)
-    url: https://sedici.unlp.edu.ar/handle/10915/190904
+  - label: Paper (JAIIO 2025, in Spanish)
+    url: https://revistas.unlp.edu.ar/JAIIO/article/view/19486
 ---
 
 A "discrete cake" is a resource made of indivisible parts that several people value differently. The goal is to divide
