@@ -1,14 +1,5 @@
 ---
-import BaseLayout from "../../layouts/BaseLayout.astro";
-import { homePaths } from "../../i18n";
+import HomePage from "../../components/HomePage.astro";
 ---
 
-<BaseLayout
-  locale="en"
-  title="DerivadaDX"
-  description="My personal website, under construction."
-  alternates={homePaths}
->
-  <h1>DerivadaDX</h1>
-  <p>Site under construction.</p>
-</BaseLayout>
+<HomePage locale="en" />

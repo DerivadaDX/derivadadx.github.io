@@ -1,4 +1,5 @@
 // @ts-check
+import sitemap from "@astrojs/sitemap";
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
@@ -12,4 +13,13 @@ export default defineConfig({
       redirectToDefaultLocale: false,
     },
   },
+  integrations: [
+    sitemap({
+      filter: (page) => !page.endsWith("/404/"),
+      i18n: {
+        defaultLocale: "es",
+        locales: { es: "es", en: "en" },
+      },
+    }),
+  ],
 });

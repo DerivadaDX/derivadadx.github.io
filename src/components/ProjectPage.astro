@@ -1,0 +1,43 @@
+---
+import { getCollection, render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { localizePath, locales, ui, type Locale } from "../i18n";
+import { projectSlug, type Project } from "../projects";
+
+interface Props {
+  locale: Locale;
+  project: Project;
+}
+
+const { locale, project } = Astro.props;
+const t = ui[locale];
+const { Content } = await render(project);
+const slug = projectSlug(project);
+const availableIn = (await getCollection("projects", (entry) => projectSlug(entry) === slug))
+  .map((entry) => entry.id.split("/")[0])
+  .filter((entryLocale): entryLocale is Locale => (locales as readonly string[]).includes(entryLocale));
+---
+
+<BaseLayout
+  locale={locale}
+  path={`/projects/${slug}/`}
+  title={project.data.title}
+  description={project.data.summary}
+  ogType="article"
+  availableIn={availableIn}
+  fallbackPath="/projects/"
+>
+  <p class="muted">
+    <a href={localizePath("/projects/", locale)}>{t.projects}</a>
+  </p>
+  <h1>{project.data.title}</h1>
+  <p class="lead">{project.data.summary}</p>
+  <Content />
+  <ul>
+    {project.data.links.map((link) => (
+      <li>
+        <a href={link.url}>{link.label}</a>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>

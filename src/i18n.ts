@@ -4,12 +4,52 @@ export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "es";
 
-export const languageNames: Record<Locale, string> = {
-  es: "Español",
-  en: "English",
+/** Prefijo de URL de cada idioma: el idioma por defecto vive en la raíz. */
+const prefixes: Record<Locale, string> = {
+  es: "",
+  en: "/en",
 };
 
-export const homePaths: Record<Locale, string> = {
-  es: "/",
-  en: "/en/",
+/** Convierte una ruta independiente del idioma (por ejemplo `/about/`) en la ruta del idioma indicado. */
+export function localizePath(path: string, locale: Locale): string {
+  return `${prefixes[locale]}${path}`;
+}
+
+/** Valor de `og:locale` de cada idioma. */
+export const ogLocales: Record<Locale, string> = {
+  es: "es_AR",
+  en: "en_US",
 };
+
+export const contact = {
+  email: "derivadadx@gmail.com",
+  github: "https://github.com/DerivadaDX",
+  linkedin: "https://www.linkedin.com/in/ivanmfernandez/",
+};
+
+export const ui = {
+  es: {
+    languageName: "Español",
+    languageNav: "Idioma",
+    mainNav: "Navegación principal",
+    skipToContent: "Ir al contenido",
+    home: "Inicio",
+    projects: "Proyectos",
+    about: "Sobre mí",
+    contact: "Contacto",
+    email: "Correo",
+    switchTo: "Ver en español",
+  },
+  en: {
+    languageName: "English",
+    languageNav: "Language",
+    mainNav: "Main navigation",
+    skipToContent: "Skip to content",
+    home: "Home",
+    projects: "Projects",
+    about: "About",
+    contact: "Contact",
+    email: "Email",
+    switchTo: "View in English",
+  },
+} satisfies Record<Locale, Record<string, string>>;
