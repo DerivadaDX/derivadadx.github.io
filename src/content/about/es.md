@@ -16,7 +16,7 @@ Fuera del trabajo me gustan la matemática, la lectura, la música, los videojue
 
 ## Publicaciones
 
-- _[Técnicas evolutivas para división justa de tortas discretas](https://sedici.unlp.edu.ar/handle/10915/190904)_
+- _[Técnicas evolutivas para división justa de tortas discretas](https://revistas.unlp.edu.ar/JAIIO/article/view/19486)_
   (2025). Iván Fernández, Javier Marenco, Tomás Tetzlaff.
 - <span lang="en">_[Cake-cutting applied to genomic fragments with repeated sequences](https://2026.a2b2c.org.ar/assets/docs/XVCAB2C_book_of_abstracts.pdf#page=96)_</span>
   (2026). Iván Fernández, Javier Marenco, Tomás Tetzlaff.

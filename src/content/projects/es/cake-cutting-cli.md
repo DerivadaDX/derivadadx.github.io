@@ -7,8 +7,8 @@ order: 1
 links:
   - label: Código en GitHub
     url: https://github.com/DerivadaDX/CakeCuttingCLI
-  - label: Paper (SIIIO 2025)
-    url: https://sedici.unlp.edu.ar/handle/10915/190904
+  - label: Paper (JAIIO 2025)
+    url: https://revistas.unlp.edu.ar/JAIIO/article/view/19486
 ---
 
 Una "torta discreta" es un recurso formado por partes indivisibles que varias personas valoran de forma distinta. El
