@@ -1,42 +1,29 @@
 # Changelog
 
-All notable changes to this project will be documented in this file. See
-[commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
+All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
 ## [2.0.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v1.1.0...v2.0.0) (2026-12-08)
 
 ### ⚠ BREAKING CHANGES
 
-- **sitio:** rediseño del sitio con Astro, español e inglés e identidad visual propia
-  ([#47](https://github.com/DerivadaDX/derivadadx.github.io/issues/47))
+* **sitio:** rediseño del sitio con Astro, español e inglés e identidad visual propia ([#47](https://github.com/DerivadaDX/derivadadx.github.io/issues/47))
 
 ### Features
 
-- **sitio:** rediseño del sitio con Astro, español e inglés e identidad visual propia
-  ([#47](https://github.com/DerivadaDX/derivadadx.github.io/issues/47))
-  ([5a0c091](https://github.com/DerivadaDX/derivadadx.github.io/commit/5a0c0919ded7a142ae1981ea0d99a1812300c085))
+* **sitio:** rediseño del sitio con Astro, español e inglés e identidad visual propia ([#47](https://github.com/DerivadaDX/derivadadx.github.io/issues/47)) ([5a0c091](https://github.com/DerivadaDX/derivadadx.github.io/commit/5a0c0919ded7a142ae1981ea0d99a1812300c085))
 
 ### Bug Fixes
 
-- **release:** configuración del changelog en .versionrc.json
-  ([#49](https://github.com/DerivadaDX/derivadadx.github.io/issues/49))
-  ([138a546](https://github.com/DerivadaDX/derivadadx.github.io/commit/138a546d599004b31da8b393da1715551e570625))
-- **release:** corrección en el merge del pr de release y los links del changelog
-  ([#40](https://github.com/DerivadaDX/derivadadx.github.io/issues/40))
-  ([fc669e3](https://github.com/DerivadaDX/derivadadx.github.io/commit/fc669e383133cbb3c200a044ac1e8dc9245b1ef1))
-- **release:** formato del changelog con prettier ([#42](https://github.com/DerivadaDX/derivadadx.github.io/issues/42))
-  ([f78c590](https://github.com/DerivadaDX/derivadadx.github.io/commit/f78c5907f1bc7bd837efae257307b57cfd3b1ee6))
+* **release:** configuración del changelog en .versionrc.json ([#49](https://github.com/DerivadaDX/derivadadx.github.io/issues/49)) ([138a546](https://github.com/DerivadaDX/derivadadx.github.io/commit/138a546d599004b31da8b393da1715551e570625))
+* **release:** corrección en el merge del pr de release y los links del changelog ([#40](https://github.com/DerivadaDX/derivadadx.github.io/issues/40)) ([fc669e3](https://github.com/DerivadaDX/derivadadx.github.io/commit/fc669e383133cbb3c200a044ac1e8dc9245b1ef1))
+* **release:** formato del changelog con prettier ([#42](https://github.com/DerivadaDX/derivadadx.github.io/issues/42)) ([f78c590](https://github.com/DerivadaDX/derivadadx.github.io/commit/f78c5907f1bc7bd837efae257307b57cfd3b1ee6))
 
 ## [1.1.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v1.0.0...v1.1.0) (2026-12-04)
 
 ### Features
 
-- **release:** se agregó la publicación de releases con github actions
-  ([#37](https://github.com/DerivadaDX/derivadadx.github.io/issues/37))
-  ([1393e5c](https://github.com/DerivadaDX/derivadadx.github.io/commit/1393e5c649bd119575e27e41e1eeb8a5dfdaaa8f))
+* **release:** se agregó la publicación de releases con github actions ([#37](https://github.com/DerivadaDX/derivadadx.github.io/issues/37)) ([1393e5c](https://github.com/DerivadaDX/derivadadx.github.io/commit/1393e5c649bd119575e27e41e1eeb8a5dfdaaa8f))
 
 ### Bug Fixes
 
-- **inicio:** remoción del enlace al juego de android no disponible
-  ([#38](https://github.com/DerivadaDX/derivadadx.github.io/issues/38))
-  ([81adc1f](https://github.com/DerivadaDX/derivadadx.github.io/commit/81adc1ff4b21d681fbc994f8407e6acb32379cd6))
+* **inicio:** remoción del enlace al juego de android no disponible ([#38](https://github.com/DerivadaDX/derivadadx.github.io/issues/38)) ([81adc1f](https://github.com/DerivadaDX/derivadadx.github.io/commit/81adc1ff4b21d681fbc994f8407e6acb32379cd6))

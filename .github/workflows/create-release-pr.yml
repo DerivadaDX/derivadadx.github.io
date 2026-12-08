@@ -73,12 +73,6 @@ jobs:
           ' CHANGELOG.md
           echo "::endgroup::"
 
-          # El formato lo aplica el hook postchangelog de .versionrc.json; acá solo se verifica que haya corrido.
-          if ! npx prettier --check CHANGELOG.md; then
-            echo "CHANGELOG.md no quedó formateado; revisar el hook postchangelog de .versionrc.json" >&2
-            exit 1
-          fi
-
           if grep -q "github.com/DerivadaDX/derivadadx/" CHANGELOG.md; then
             echo "CHANGELOG.md tiene links al repositorio equivocado; revisar .versionrc.json" >&2
             exit 1

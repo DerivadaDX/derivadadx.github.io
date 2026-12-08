@@ -1,8 +1,5 @@
 {
   "commitUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/commit/{{hash}}",
   "compareUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/compare/{{previousTag}}...{{currentTag}}",
-  "issueUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/issues/{{id}}",
-  "scripts": {
-    "postchangelog": "prettier --write CHANGELOG.md"
-  }
+  "issueUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/issues/{{id}}"
 }

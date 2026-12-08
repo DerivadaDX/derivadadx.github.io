@@ -78,11 +78,6 @@ jobs:
             exit 1
           fi
 
-          # CHANGELOG.md está cortado a 120 caracteres por línea; en las notas del release
-          # GitHub mostraría cada corte como un salto de línea, así que se unen las líneas.
-          npx prettier --parser markdown --prose-wrap never < "${notes_file}" > "${notes_file}.tmp"
-          mv "${notes_file}.tmp" "${notes_file}"
-
           echo "file=${notes_file}" >> "${GITHUB_OUTPUT}"
 
       - name: Create GitHub release
@@ -107,8 +102,6 @@ jobs:
             --title "v${version}" \
             --notes-file "${RELEASE_NOTES_FILE}"
 
-      # Un release creado con github.token no dispara otros workflows, así que el deploy se
-      # inicia explícitamente sobre main, la única rama habilitada para el entorno github-pages.
       - name: Deploy site
         env:
           GH_TOKEN: ${{ github.token }}
