@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { localizePath, ui, type Locale } from "../i18n";
+import { getProjects, projectSlug } from "../projects";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui[locale];
+const projects = await getProjects(locale);
+
+const description = {
+  es: "Proyectos de software que desarrollé.",
+  en: "Software projects I've built.",
+}[locale];
+---
+
+<BaseLayout locale={locale} path="/projects/" title={t.projects} description={description}>
+  <h1>{t.projects}</h1>
+  <ul class="project-list">
+    {projects.map((project) => (
+      <li>
+        <h2>
+          <a href={localizePath(`/projects/${projectSlug(project)}/`, locale)}>{project.data.title}</a>
+        </h2>
+        <p>{project.data.summary}</p>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>

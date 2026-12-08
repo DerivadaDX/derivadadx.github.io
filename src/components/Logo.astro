@@ -1,0 +1,15 @@
+---
+import logo from "../assets/logo.svg?raw";
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+const svg = logo.replace(
+  "<svg ",
+  `<svg class="${["logo", className].filter(Boolean).join(" ")}" aria-hidden="true" focusable="false" `,
+);
+---
+
+<Fragment set:html={svg} />

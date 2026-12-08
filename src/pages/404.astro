@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<!-- GitHub Pages sirve una única página 404 para todo el sitio, así que muestra ambos idiomas. -->
+<BaseLayout
+  locale="es"
+  path="/404.html"
+  title="Página no encontrada"
+  description="La página que buscás no existe."
+  alternates={false}
+>
+  <h1>Página no encontrada</h1>
+  <p>
+    La página que buscás no existe. Podés volver al <a href="/">inicio</a>.
+  </p>
+  <div lang="en">
+    <h2>Page not found</h2>
+    <p>
+      The page you're looking for doesn't exist. You can go back to the <a href="/en/">home page</a>.
+    </p>
+  </div>
+</BaseLayout>

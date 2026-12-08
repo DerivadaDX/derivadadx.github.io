@@ -1,0 +1,315 @@
+/* Identidad visual: tablero oscuro con grilla, contenido en tarjetas, New Computer Modern y acento bordó. */
+
+@font-face {
+  font-family: "New Computer Modern";
+  src: url("/fonts/newcm10-book.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "New Computer Modern";
+  src: url("/fonts/newcm10-bookitalic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "New Computer Modern";
+  src: url("/fonts/newcm10-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "New Computer Modern";
+  src: url("/fonts/newcm10-bolditalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Por ahora el sitio es solo oscuro; los colores viven en variables para poder sumar un tema claro. */
+:root {
+  color-scheme: dark;
+  --background: #111317;
+  --grid-line: rgb(255 255 255 / 4.5%);
+  --grid-size: 28px;
+  --surface: #1b1e24;
+  --surface-hover: #262a32;
+  --border: #2b3039;
+  --text: #e9e7e2;
+  --muted: #a7abb3;
+  --accent: #eba3ae;
+  --accent-strong: #8c2635;
+  --accent-surface: #3d1c23;
+  --logo-shade: #6b7280;
+  --radius: 16px;
+  --font-text: "New Computer Modern", "Latin Modern Roman", "Computer Modern Serif", Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--background);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font: 400 1.3rem/1.5 var(--font-text);
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+.page {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 3rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 3%),
+    0 8px 24px rgb(0 0 0 / 25%);
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible,
+main:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1;
+  padding: 0.4rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Encabezado */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+  padding: 0.6rem 0.75rem 0.6rem 0.9rem;
+}
+
+.site-brand {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-right: auto;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.35rem;
+  text-decoration: none;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+
+.logo-main {
+  fill: currentColor;
+}
+
+.logo-shade {
+  fill: var(--logo-shade);
+}
+
+.site-header ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.pill:hover {
+  background: var(--surface-hover);
+}
+
+.pill[aria-current="page"] {
+  background: var(--accent-surface);
+  box-shadow: inset 0 0 0 1px var(--accent-strong);
+}
+
+.pill.language {
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+/* Contenido */
+
+main.card {
+  padding: 2.5rem clamp(1.25rem, 5vw, 3rem);
+  border-top: 3px solid var(--accent-strong);
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 2.5rem);
+}
+
+h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.5rem;
+}
+
+p,
+li {
+  max-width: 62ch;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+main > :last-child {
+  margin-bottom: 0;
+}
+
+main ul {
+  padding-left: 1.2rem;
+}
+
+main li + li {
+  margin-top: 0.6rem;
+}
+
+.lead {
+  font-size: 1.45rem;
+}
+
+.breadcrumb {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.project-list {
+  padding: 0;
+  list-style: none;
+}
+
+.project-list h2 {
+  margin: 0 0 0.25rem;
+}
+
+.project-list li + li {
+  margin-top: 1.75rem;
+}
+
+/* Pie */
+
+.site-footer {
+  padding: 0.8rem 1rem;
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.1rem;
+}
+
+.site-footer a {
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pill,
+  .skip-link {
+    transition:
+      background-color 120ms ease,
+      transform 120ms ease;
+  }
+}
+
+.project-list p {
+  margin-bottom: 0;
+}
+
+/* En pantallas angostas se reduce el cuerpo para mantener líneas de al menos ~40 caracteres. */
+@media (max-width: 30rem) {
+  body {
+    font-size: 1.15rem;
+  }
+
+  .lead {
+    font-size: 1.25rem;
+  }
+
+  main.card {
+    padding: 1.75rem 1.25rem;
+  }
+}
