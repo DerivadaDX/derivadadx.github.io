@@ -31,9 +31,16 @@
     "commit-and-tag-version": "^13.0.0",
     "html-validate": "^11.27.0",
     "linkinator": "^8.1.0",
-    "pa11y-ci": "^5.0.0",
+    "pa11y": "^10.0.0",
     "prettier": "^3.10.2",
-    "prettier-plugin-astro": "^1.1.2"
+    "prettier-plugin-astro": "^1.1.2",
+    "puppeteer": "25.19.0",
+    "saxes": "6.0.0"
+  },
+  "overrides": {
+    "linkinator": {
+      "glob": "^14.0.9"
+    }
   },
   "allowScripts": {
     "puppeteer@25.19.0": true
