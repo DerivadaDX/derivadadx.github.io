@@ -65,6 +65,25 @@ jobs:
 
           version="$(node -p "require('./package.json').version")"
 
+          echo "::group::Sección v${version} de CHANGELOG.md"
+          awk -v version="${version}" '
+            $0 ~ "^## \\[" version "\\]" { printing=1 }
+            printing && $0 ~ "^## \\[" && $0 !~ "^## \\[" version "\\]" { exit }
+            printing { print }
+          ' CHANGELOG.md
+          echo "::endgroup::"
+
+          # El formato lo aplica el hook postchangelog de .versionrc.json; acá solo se verifica que haya corrido.
+          if ! npx prettier --check CHANGELOG.md; then
+            echo "CHANGELOG.md no quedó formateado; revisar el hook postchangelog de .versionrc.json" >&2
+            exit 1
+          fi
+
+          if grep -q "github.com/DerivadaDX/derivadadx/" CHANGELOG.md; then
+            echo "CHANGELOG.md tiene links al repositorio equivocado; revisar .versionrc.json" >&2
+            exit 1
+          fi
+
           if git diff --quiet -- package.json package-lock.json CHANGELOG.md; then
             echo "npm run version no produjo cambios de release" >&2
             exit 1
