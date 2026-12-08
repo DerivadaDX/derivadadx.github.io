@@ -21,14 +21,6 @@
     "version": "commit-and-tag-version --skip.commit=true --skip.tag=true",
     "lint:a11y": "node tools/check-a11y.mjs"
   },
-  "commit-and-tag-version": {
-    "commitUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/commit/{{hash}}",
-    "compareUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/compare/{{previousTag}}...{{currentTag}}",
-    "issueUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/issues/{{id}}",
-    "scripts": {
-      "postchangelog": "prettier --write CHANGELOG.md"
-    }
-  },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/sitemap": "^3.7.7",

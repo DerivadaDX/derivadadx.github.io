@@ -63,7 +63,23 @@ jobs:
 
           npm run version
 
+          # No depender del hook postchangelog para dejar el CHANGELOG con el formato que exige CI.
+          npx prettier --write CHANGELOG.md
+
           version="$(node -p "require('./package.json').version")"
+
+          echo "::group::Sección v${version} de CHANGELOG.md"
+          awk -v version="${version}" '
+            $0 ~ "^## \\[" version "\\]" { printing=1 }
+            printing && $0 ~ "^## \\[" && $0 !~ "^## \\[" version "\\]" { exit }
+            printing { print }
+          ' CHANGELOG.md
+          echo "::endgroup::"
+
+          if grep -q "github.com/DerivadaDX/derivadadx/" CHANGELOG.md; then
+            echo "CHANGELOG.md tiene links al repositorio equivocado; revisar .versionrc.json" >&2
+            exit 1
+          fi
 
           if git diff --quiet -- package.json package-lock.json CHANGELOG.md; then
             echo "npm run version no produjo cambios de release" >&2
