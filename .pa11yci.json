@@ -1,9 +1,0 @@
-{
-  "defaults": {
-    "standard": "WCAG2AA",
-    "runners": ["htmlcs", "axe"],
-    "chromeLaunchConfig": {
-      "args": ["--no-sandbox"]
-    }
-  }
-}
