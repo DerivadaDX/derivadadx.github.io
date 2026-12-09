@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.1.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.0.0...v2.1.0) (2026-12-09)
+
+### Features
+
+* **sitio:** enlace a ORCID en el pie de página ([#54](https://github.com/DerivadaDX/derivadadx.github.io/issues/54)) ([b1ec9e1](https://github.com/DerivadaDX/derivadadx.github.io/commit/b1ec9e1f2bc99483f7f8def90ac56ae25a82acc7))
+* **sitio:** enlace del póster de A2B2C 2026 a su DOI de Zenodo ([#53](https://github.com/DerivadaDX/derivadadx.github.io/issues/53)) ([7f0ca07](https://github.com/DerivadaDX/derivadadx.github.io/commit/7f0ca07a39b8a625e84245fca52effa2fbabaa89))
+
+### Bug Fixes
+
+* **deps:** corrección de vulnerabilidades encontradas por dependabot ([#51](https://github.com/DerivadaDX/derivadadx.github.io/issues/51)) ([19e4bf0](https://github.com/DerivadaDX/derivadadx.github.io/commit/19e4bf0ebbab1947f02207f8ded021738f8df4a0))
+
 ## [2.0.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v1.1.0...v2.0.0) (2026-12-08)
 
 ### ⚠ BREAKING CHANGES
