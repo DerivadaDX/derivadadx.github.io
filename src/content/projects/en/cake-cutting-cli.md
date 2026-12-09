@@ -8,6 +8,8 @@ links:
     url: https://github.com/DerivadaDX/CakeCuttingCLI
   - label: Paper (JAIIO 2025, in Spanish)
     url: https://revistas.unlp.edu.ar/JAIIO/article/view/19486
+  - label: Poster (A2B2C 2026)
+    url: https://doi.org/10.5281/zenodo.25014552
 ---
 
 A "discrete cake" is a resource made of indivisible parts that several people value differently. The goal is to divide
