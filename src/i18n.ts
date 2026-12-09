@@ -25,6 +25,7 @@ export const contact = {
   email: "derivadadx@gmail.com",
   github: "https://github.com/DerivadaDX",
   linkedin: "https://www.linkedin.com/in/ivanmfernandez/",
+  orcid: "https://orcid.org/0009-0001-2987-5244",
 };
 
 export const ui = {
