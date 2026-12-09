@@ -18,5 +18,5 @@ Fuera del trabajo me gustan la matemática, la lectura, la música, los videojue
 
 - _[Técnicas evolutivas para división justa de tortas discretas](https://revistas.unlp.edu.ar/JAIIO/article/view/19486)_
   (2025). Iván Fernández, Javier Marenco, Tomás Tetzlaff.
-- <span lang="en">_[Cake-cutting applied to genomic fragments with repeated sequences](https://2026.a2b2c.org.ar/assets/docs/XVCAB2C_book_of_abstracts.pdf#page=96)_</span>
+- <span lang="en">_[Cake-cutting applied to genomic fragments with repeated sequences](https://doi.org/10.5281/zenodo.25014552)_</span>
   (2026). Iván Fernández, Javier Marenco, Tomás Tetzlaff.
