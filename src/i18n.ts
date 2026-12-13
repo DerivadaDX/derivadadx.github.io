@@ -32,6 +32,10 @@ export const ui = {
   es: {
     languageName: "Español",
     languageNav: "Idioma",
+    theme: "Tema",
+    system: "Sistema",
+    light: "Claro",
+    dark: "Oscuro",
     mainNav: "Navegación principal",
     skipToContent: "Ir al contenido",
     home: "Inicio",
@@ -45,6 +49,10 @@ export const ui = {
   en: {
     languageName: "English",
     languageNav: "Language",
+    theme: "Theme",
+    system: "System",
+    light: "Light",
+    dark: "Dark",
     mainNav: "Main navigation",
     skipToContent: "Skip to content",
     home: "Home",
