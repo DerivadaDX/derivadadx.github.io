@@ -1,4 +1,16 @@
-# derivadadx.com
+<h1 align="center">derivadadx.com</h1>
+
+<p align="center">
+  <a href="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/ci.yml">
+    <img src="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI">
+  </a>
+  <a href="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/deploy-site.yml">
+    <img src="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/deploy-site.yml/badge.svg" alt="Despliegue en GitHub Pages">
+  </a>
+  <a href="https://github.com/DerivadaDX/derivadadx.github.io/releases/latest">
+    <img src="https://img.shields.io/github/v/release/DerivadaDX/derivadadx.github.io" alt="Último release">
+  </a>
+</p>
 
 Código fuente de mi sitio web personal, publicado en [derivadadx.com](https://derivadadx.com).
 
@@ -7,7 +19,7 @@ estáticos, sin JavaScript en el navegador, y se publica en GitHub Pages.
 
 ## Requisitos
 
-- Node.js 22.23.4 o superior (la versión mayor está fijada en `.nvmrc`).
+- Node.js 22.23.4 o superior (la _major version_ está fijada en `.nvmrc`).
 
 ## Desarrollo local
 
