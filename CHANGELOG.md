@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.2.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.1.0...v2.2.0) (2026-12-13)
+
+### Features
+
+* **diseño:** incorporación del modo claro y del selector de tema ([#57](https://github.com/DerivadaDX/derivadadx.github.io/issues/57)) ([5f0404e](https://github.com/DerivadaDX/derivadadx.github.io/commit/5f0404ec80361c5a91d03255eb639316f79683b3))
+
 ## [2.1.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.0.0...v2.1.0) (2026-12-09)
 
 ### Features
