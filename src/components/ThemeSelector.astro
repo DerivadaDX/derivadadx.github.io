@@ -1,4 +1,7 @@
 ---
+import SystemIcon from "../assets/icons/system.svg";
+import LightIcon from "../assets/icons/light.svg";
+import DarkIcon from "../assets/icons/dark.svg";
 import { ui, type Locale } from "../i18n";
 
 interface Props {
@@ -9,12 +12,11 @@ const t = ui[Astro.props.locale];
 const themes = ["system", "light", "dark"] as const;
 type Theme = (typeof themes)[number];
 
-const icons: Record<Theme, string> = {
-  system: "M12 3a9 9 0 1 0 0 18V3Z",
-  light:
-    "M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5",
-  dark: "M21 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z",
-};
+const icons = {
+  system: SystemIcon,
+  light: LightIcon,
+  dark: DarkIcon,
+} satisfies Record<Theme, typeof SystemIcon>;
 ---
 
 <div id="theme-selector" hidden>
@@ -26,15 +28,15 @@ const icons: Record<Theme, string> = {
     aria-label={t.theme}
   ></button>
   <div id="theme-options" class="card" role="group" aria-label={t.theme} hidden>
-    {themes.map((theme) => (
-      <button type="button" value={theme} aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          {theme === "system" && <circle cx="12" cy="12" r="9" />}
-          <path d={icons[theme]} fill={theme === "system" ? "currentColor" : undefined} />
-        </svg>
-        {t[theme]}
-      </button>
-    ))}
+    {themes.map((theme) => {
+      const Icon = icons[theme];
+      return (
+        <button type="button" value={theme} aria-pressed="false">
+          <Icon aria-hidden="true" />
+          {t[theme]}
+        </button>
+      );
+    })}
   </div>
 </div>
 
@@ -134,14 +136,9 @@ const icons: Record<Theme, string> = {
     padding: 0;
   }
 
-  svg {
+  button :global(svg) {
     width: 1.25rem;
     height: 1.25rem;
-    stroke: currentColor;
-    stroke-width: 1.75;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    fill: none;
   }
 
   #theme-options {
