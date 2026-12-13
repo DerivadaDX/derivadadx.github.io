@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.3.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.2.0...v2.3.0) (2026-12-13)
+
+### Features
+
+* **footer:** reemplazo de los textos de los links de contacto por íconos ([#61](https://github.com/DerivadaDX/derivadadx.github.io/issues/61)) ([875c017](https://github.com/DerivadaDX/derivadadx.github.io/commit/875c0172aeee84bcc3c896617aba919684bc7728))
+* **footer:** se agregó la versión del sitio al pie de página ([#63](https://github.com/DerivadaDX/derivadadx.github.io/issues/63)) ([e418f24](https://github.com/DerivadaDX/derivadadx.github.io/commit/e418f2437e085054f0975fdb2510a46f37fbfcaa))
+* **header:** agrupación de los selectores de idioma y tema ([#59](https://github.com/DerivadaDX/derivadadx.github.io/issues/59)) ([55c6fd1](https://github.com/DerivadaDX/derivadadx.github.io/commit/55c6fd1f97a694bd238617d5690bf8d7237b79fa))
+
+### Bug Fixes
+
+* **deps:** corrección de vulnerabilidades encontradas por dependabot ([#60](https://github.com/DerivadaDX/derivadadx.github.io/issues/60)) ([5108c57](https://github.com/DerivadaDX/derivadadx.github.io/commit/5108c57c0edf531ebdac250511f993afbbe478bd))
+
 ## [2.2.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.1.0...v2.2.0) (2026-12-13)
 
 ### Features
