@@ -297,16 +297,23 @@ main li + li {
 .site-footer ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.25rem;
+  gap: 0.25rem;
   justify-content: center;
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 1.1rem;
 }
 
 .site-footer a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
   color: var(--muted);
+}
+
+.site-footer a:is(:hover, :focus-visible) {
+  color: var(--accent);
 }
 
 @media (prefers-reduced-motion: no-preference) {
