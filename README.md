@@ -15,7 +15,7 @@
 Código fuente de mi sitio web personal, publicado en [derivadadx.com](https://derivadadx.com).
 
 El sitio está en español en `/` y en inglés en `/en/`. Se genera con [Astro](https://astro.build) como HTML y CSS
-estáticos, sin JavaScript en el navegador, y se publica en GitHub Pages.
+estáticos, con JavaScript para la selección del tema, y se publica en GitHub Pages.
 
 ## Requisitos
 
@@ -42,23 +42,28 @@ El servidor de desarrollo queda disponible en `http://localhost:4321`.
 
 ```text
 src/
+  assets/            Recursos que se importan desde el código y se procesan al generar el sitio.
   content/           Textos en Markdown: "Sobre mí" y proyectos, un archivo por idioma.
-  components/        Páginas parametrizadas por idioma.
+  components/        Páginas y componentes reutilizables.
   layouts/           Layout base: idioma, metadatos, navegación y pie.
   pages/             Rutas en español, las de inglés están en pages/en/.
   styles/            Estilos globales.
   i18n.ts            Idiomas, rutas y textos de la interfaz.
   content.config.ts  Esquema de las colecciones de contenido.
 public/              Archivos que se copian tal cual: fuentes, favicon, imágenes de vista previa y robots.txt.
-tools/               Scripts de verificación.
+tools/               Scripts para automatizar tareas de desarrollo y mantenimiento del sitio.
 .github/workflows/   CI, releases y deploy.
 ```
 
 ## Imágenes generadas
 
-Las imágenes de vista previa de links (`public/og/<idioma>.png`) y el ícono para iOS (`public/apple-touch-icon.png`) se
-generan a partir del logo y la tipografía con `node tools/render-images.mjs`, que requiere Firefox. Hay que volver a
-correrlo si cambian el logo, los colores o la descripción del inicio.
+Los favicons (`public/favicon.svg` y `public/favicon.ico`) y el ícono para iOS (`public/apple-touch-icon.png`) se
+generan a partir de `src/assets/logo.svg` con `node tools/render-images.mjs --icons-only`. Se necesitan Firefox e
+ImageMagick 7 (`magick`).
+
+Sin `--icons-only`, el comando también regenera las vistas previas de links (`public/og/<idioma>.png`). Hay que volver a
+correrlo sin esa opción si cambian el logo, los colores o la descripción del inicio. Si cambia la descripción,
+actualizar primero el texto correspondiente en `descriptions` dentro de `tools/render-images.mjs`.
 
 ## Agregar un proyecto
 
@@ -81,5 +86,3 @@ El sitio publicado corresponde siempre al último release:
 2. Al mergear ese PR, **Publish release** crea el release en GitHub con las notas del changelog.
 3. **Publish release** dispara **Deploy site**, que genera el sitio desde el tag del release y lo publica en GitHub
    Pages. También se puede ejecutar a mano para volver a publicar un release.
-
-Los cambios que llegan a `main` no se publican hasta el siguiente release.
