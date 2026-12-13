@@ -23,10 +23,10 @@ const baseStyles = `
   @font-face { font-family: "NCM"; src: url("${fontsUrl}/newcm10-bold.woff2"); font-weight: 700; }
   html, body { margin: 0; width: 100%; height: 100%; }
   body {
-    background-color: #111317;
-    background-image: linear-gradient(rgb(255 255 255 / 6%) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(255 255 255 / 6%) 1px, transparent 1px);
-    color: #e9e7e2;
+    background-color: #f6f5f1;
+    background-image: linear-gradient(rgb(17 19 23 / 6%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(17 19 23 / 6%) 1px, transparent 1px);
+    color: #111317;
     font-family: "NCM", serif;
   }
 `;
@@ -35,12 +35,12 @@ function ogPage(locale) {
   return `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><style>${baseStyles}
     body { background-size: 42px 42px; display: grid; place-items: center; }
     .card { box-sizing: border-box; width: 1040px; height: 470px; padding: 56px 64px; display: flex; gap: 56px;
-      align-items: center; background: #1b1e24; border: 2px solid #2b3039; border-top: 6px solid #8c2635;
-      border-radius: 28px; box-shadow: 0 16px 48px rgb(0 0 0 / 35%); }
+      align-items: center; background: #fff; border: 2px solid #d7d9dd; border-top: 6px solid #8c2635;
+      border-radius: 28px; box-shadow: 0 16px 48px rgb(17 19 23 / 7%); }
     .card svg { width: 260px; height: 260px; flex: none; }
     h1 { margin: 0 0 20px; font-size: 76px; line-height: 1; }
-    p { margin: 0; font-size: 36px; line-height: 1.35; color: #d9d6cf; }
-    .url { margin-top: 28px; font-size: 30px; color: #eba3ae; }
+    p { margin: 0; font-size: 36px; line-height: 1.35; color: #555c68; }
+    .url { margin-top: 28px; font-size: 30px; color: #8c2635; }
   </style></head><body><div class="card">${logo}<div><h1>DerivadaDX</h1><p>${descriptions[locale]}</p>
   <p class="url">derivadadx.com${locale === "es" ? "" : "/en/"}</p></div></div></body></html>`;
 }
