@@ -1,5 +1,14 @@
 # derivadadx.com
 
+[![CI][ci-badge]][ci] [![Despliegue en GitHub Pages][deploy-badge]][deploy] [![Último release][release-badge]][release]
+
+[ci-badge]: https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/ci.yml/badge.svg?branch=main
+[ci]: https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/ci.yml
+[deploy-badge]: https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/deploy-site.yml/badge.svg
+[deploy]: https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/deploy-site.yml
+[release-badge]: https://img.shields.io/github/v/release/DerivadaDX/derivadadx.github.io
+[release]: https://github.com/DerivadaDX/derivadadx.github.io/releases/latest
+
 Código fuente de mi sitio web personal, publicado en [derivadadx.com](https://derivadadx.com).
 
 El sitio está en español en `/` y en inglés en `/en/`. Se genera con [Astro](https://astro.build) como HTML y CSS
@@ -7,7 +16,7 @@ estáticos, sin JavaScript en el navegador, y se publica en GitHub Pages.
 
 ## Requisitos
 
-- Node.js 22.23.4 o superior (la versión mayor está fijada en `.nvmrc`).
+- Node.js 22.23.4 o superior (la _major version_ está fijada en `.nvmrc`).
 
 ## Desarrollo local
 
