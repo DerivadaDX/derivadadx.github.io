@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { version } from "../../package.json";
 import EmailIcon from "../assets/icons/email.svg";
 import GitHubIcon from "../assets/icons/github.svg";
 import GlobeIcon from "../assets/icons/globe.svg";
@@ -168,6 +169,7 @@ const navItems = [
             </li>
           ))}
         </ul>
+        <span class="site-version">v{version}</span>
       </footer>
     </div>
   </body>
