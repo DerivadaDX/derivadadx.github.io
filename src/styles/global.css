@@ -1,4 +1,4 @@
-/* Identidad visual: tablero oscuro con grilla, contenido en tarjetas, New Computer Modern y acento bordó. */
+/* Identidad visual: tablero con grilla, contenido en tarjetas, New Computer Modern y acento bordó. */
 
 @font-face {
   font-family: "New Computer Modern";
@@ -32,23 +32,33 @@
   font-display: swap;
 }
 
-/* Por ahora el sitio es solo oscuro; los colores viven en variables para poder sumar un tema claro. */
 :root {
-  color-scheme: dark;
-  --background: #111317;
-  --grid-line: rgb(255 255 255 / 4.5%);
+  color-scheme: light dark;
+  --background: light-dark(#f6f5f1, #111317);
+  --grid-line: light-dark(rgb(17 19 23 / 6%), rgb(255 255 255 / 4.5%));
   --grid-size: 28px;
-  --surface: #1b1e24;
-  --surface-hover: #262a32;
-  --border: #2b3039;
-  --text: #e9e7e2;
-  --muted: #a7abb3;
-  --accent: #eba3ae;
+  --surface: light-dark(#fff, #1b1e24);
+  --surface-hover: light-dark(#eeeff1, #262a32);
+  --border: light-dark(#d7d9dd, #2b3039);
+  --text: light-dark(#111317, #e9e7e2);
+  --muted: light-dark(#555c68, #a7abb3);
+  --accent: light-dark(var(--accent-strong), #eba3ae);
   --accent-strong: #8c2635;
-  --accent-surface: #3d1c23;
-  --logo-shade: #6b7280;
+  --accent-surface: light-dark(#fae9ec, #3d1c23);
+  --logo-shade: light-dark(#8a8f98, #6b7280);
+  --card-shadow:
+    inset 0 1px 0 light-dark(transparent, rgb(255 255 255 / 3%)),
+    0 8px 24px light-dark(rgb(17 19 23 / 7%), rgb(0 0 0 / 25%));
   --radius: 16px;
   --font-text: "New Computer Modern", "Latin Modern Roman", "Computer Modern Serif", Georgia, serif;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 *,
@@ -85,9 +95,7 @@ body {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 3%),
-    0 8px 24px rgb(0 0 0 / 25%);
+  box-shadow: var(--card-shadow);
 }
 
 a {
@@ -101,6 +109,7 @@ a:hover {
 }
 
 a:focus-visible,
+button:focus-visible,
 main:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
@@ -194,7 +203,14 @@ main:focus-visible {
   box-shadow: inset 0 0 0 1px var(--accent-strong);
 }
 
-.pill.language {
+.preferences {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pill.language,
+.pill.theme-trigger {
   border: 1px solid var(--border);
   color: var(--muted);
 }
@@ -287,7 +303,7 @@ main li + li {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .pill,
+  .pill:not([aria-current="page"]),
   .skip-link {
     transition:
       background-color 120ms ease,
@@ -301,6 +317,18 @@ main li + li {
 
 /* En pantallas angostas se reduce el cuerpo para mantener líneas de al menos ~40 caracteres. */
 @media (max-width: 30rem) {
+  .site-header {
+    column-gap: 0.4rem;
+  }
+
+  .preferences {
+    margin-left: auto;
+  }
+
+  .site-header a.pill {
+    padding-inline: 0.4rem;
+  }
+
   body {
     font-size: 1.15rem;
   }

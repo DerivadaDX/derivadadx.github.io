@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import Logo from "../components/Logo.astro";
+import ThemeSelector from "../components/ThemeSelector.astro";
 import { contact, defaultLocale, localizePath, locales, ogLocales, ui, type Locale } from "../i18n";
 
 interface Props {
@@ -67,7 +68,19 @@ const navItems = [
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#111317" />
+    <meta id="dark-theme-color" name="theme-color" media="(prefers-color-scheme: dark)" content="#111317" />
+    <meta name="theme-color" content="#f6f5f1" />
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.dataset.theme = theme;
+          document.getElementById("dark-theme-color").media = theme === "dark" ? "all" : "not all";
+        }
+      } catch {
+        // Sin almacenamiento disponible se usa la preferencia del sistema.
+      }
+    </script>
     <link rel="preload" href="/fonts/newcm10-book.woff2" as="font" type="font/woff2" crossorigin />
 
     <meta property="og:site_name" content={siteName} />
@@ -105,25 +118,28 @@ const navItems = [
             ))}
           </ul>
         </nav>
-        {alternates && (
-          <nav aria-label={t.languageNav}>
-            <ul>
-              {otherLocales.map((other) => (
-                <li>
-                  <a
-                    class="pill language"
-                    href={languageLinkPath(other)}
-                    hreflang={other}
-                    lang={other}
-                    title={ui[other].switchTo}
-                  >
-                    {ui[other].languageName}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        )}
+        <div class="preferences">
+          {alternates && (
+            <nav aria-label={t.languageNav}>
+              <ul>
+                {otherLocales.map((other) => (
+                  <li>
+                    <a
+                      class="pill language"
+                      href={languageLinkPath(other)}
+                      hreflang={other}
+                      lang={other}
+                      title={ui[other].switchTo}
+                    >
+                      {ui[other].languageName}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
+          <ThemeSelector locale={locale} />
+        </div>
       </header>
       <main id="content" class="card" tabindex="-1">
         <slot />
