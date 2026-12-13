@@ -45,7 +45,6 @@
   --accent: light-dark(var(--accent-strong), #eba3ae);
   --accent-strong: #8c2635;
   --accent-surface: light-dark(#fae9ec, #3d1c23);
-  --logo-shade: light-dark(#8a8f98, #6b7280);
   --card-shadow:
     inset 0 1px 0 light-dark(transparent, rgb(255 255 255 / 3%)),
     0 8px 24px light-dark(rgb(17 19 23 / 7%), rgb(0 0 0 / 25%));
@@ -165,14 +164,7 @@ main:focus-visible {
   width: 40px;
   height: 40px;
   flex: none;
-}
-
-.logo-main {
-  fill: currentColor;
-}
-
-.logo-shade {
-  fill: var(--logo-shade);
+  border-radius: 8px;
 }
 
 .site-header ul {

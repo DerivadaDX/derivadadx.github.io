@@ -1,7 +1,8 @@
 // Genera las imágenes estáticas del sitio a partir del logo y de la tipografía:
 //   public/og/<idioma>.png     vista previa de links (1200×630)
 //   public/apple-touch-icon.png ícono para iOS (180×180)
-// Requiere Firefox instalado. Uso: node tools/render-images.mjs
+//   public/favicon.svg e .ico   íconos del navegador
+// Requiere Firefox e ImageMagick. Uso: node tools/render-images.mjs [--icons-only]
 import { execFileSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -28,8 +29,6 @@ const baseStyles = `
     color: #e9e7e2;
     font-family: "NCM", serif;
   }
-  .logo-main { fill: #e9e7e2; }
-  .logo-shade { fill: #6b7280; }
 `;
 
 function ogPage(locale) {
@@ -46,11 +45,15 @@ function ogPage(locale) {
   <p class="url">derivadadx.com${locale === "es" ? "" : "/en/"}</p></div></div></body></html>`;
 }
 
-function touchIconPage() {
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${baseStyles}
-    body { background: #1b1e24; display: grid; place-items: center; }
-    svg { width: 150px; height: 150px; }
+function renderIcons() {
+  const touchIcon = join(root, "public/apple-touch-icon.png");
+  const page = `<!doctype html><html><head><meta charset="utf-8"><style>
+    body { margin: 0; }
+    svg { display: block; width: 100%; }
   </style></head><body>${logo}</body></html>`;
+  render(page, touchIcon, 180, 180);
+  execFileSync("magick", [touchIcon, "-resize", "32x32", join(root, "public/favicon.ico")]);
+  writeFileSync(join(root, "public/favicon.svg"), logo);
 }
 
 function render(html, output, width, height) {
@@ -79,8 +82,10 @@ function render(html, output, width, height) {
   }
 }
 
-mkdirSync(join(root, "public/og"), { recursive: true });
-for (const locale of ["es", "en"]) {
-  render(ogPage(locale), join(root, `public/og/${locale}.png`), 1200, 630);
+renderIcons();
+if (!process.argv.includes("--icons-only")) {
+  mkdirSync(join(root, "public/og"), { recursive: true });
+  for (const locale of ["es", "en"]) {
+    render(ogPage(locale), join(root, `public/og/${locale}.png`), 1200, 630);
+  }
 }
-render(touchIconPage(), join(root, "public/apple-touch-icon.png"), 180, 180);
