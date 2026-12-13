@@ -28,8 +28,6 @@ const baseStyles = `
     color: #e9e7e2;
     font-family: "NCM", serif;
   }
-  .logo-main { fill: #e9e7e2; }
-  .logo-shade { fill: #6b7280; }
 `;
 
 function ogPage(locale) {
