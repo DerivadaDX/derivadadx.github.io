@@ -1,4 +1,11 @@
 {
+  "types": [
+    { "type": "feat", "section": "Features" },
+    { "type": "fix", "section": "Bug Fixes" },
+    { "type": "perf", "section": "Performance Improvements" },
+    { "type": "style", "section": "Styles" },
+    { "type": "refactor", "section": "Code Refactoring" }
+  ],
   "commitUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/commit/{{hash}}",
   "compareUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/compare/{{previousTag}}...{{currentTag}}",
   "issueUrlFormat": "https://github.com/DerivadaDX/derivadadx.github.io/issues/{{id}}"
