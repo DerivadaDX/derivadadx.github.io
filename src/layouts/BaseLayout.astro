@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import GlobeIcon from "../assets/icons/globe.svg";
 import Logo from "../components/Logo.astro";
 import ThemeSelector from "../components/ThemeSelector.astro";
 import { contact, defaultLocale, localizePath, locales, ogLocales, ui, type Locale } from "../i18n";
@@ -129,9 +130,11 @@ const navItems = [
                       href={languageLinkPath(other)}
                       hreflang={other}
                       lang={other}
+                      aria-label={`${other.toUpperCase()}: ${ui[other].switchTo}`}
                       title={ui[other].switchTo}
                     >
-                      {ui[other].languageName}
+                      <GlobeIcon width="18" height="18" aria-hidden="true" />
+                      {other.toUpperCase()}
                     </a>
                   </li>
                 ))}

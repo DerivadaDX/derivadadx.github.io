@@ -30,7 +30,6 @@ export const contact = {
 
 export const ui = {
   es: {
-    languageName: "Español",
     languageNav: "Idioma",
     theme: "Tema",
     system: "Sistema",
@@ -47,7 +46,6 @@ export const ui = {
     ogImageAlt: "Logo de DerivadaDX junto a la descripción del sitio",
   },
   en: {
-    languageName: "English",
     languageNav: "Language",
     theme: "Theme",
     system: "System",
