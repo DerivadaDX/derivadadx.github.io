@@ -291,7 +291,18 @@ main li + li {
 /* Pie */
 
 .site-footer {
-  padding: 0.8rem 1rem;
+  display: grid;
+  justify-content: center;
+  gap: 0.125rem;
+  padding: 0.625rem 1rem 0.875rem;
+}
+
+.site-version {
+  border-top: 1px solid var(--border);
+  padding-top: 0.5rem;
+  color: var(--muted);
+  font: 0.8125rem/1.25rem monospace;
+  text-align: center;
 }
 
 .site-footer ul {
