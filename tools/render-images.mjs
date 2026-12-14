@@ -47,13 +47,10 @@ function ogPage(locale) {
 
 function renderIcons() {
   const touchIcon = join(root, "public/apple-touch-icon.png");
-  const page = `<!doctype html><html><head><meta charset="utf-8"><style>
-    body { margin: 0; }
-    svg { display: block; width: 100%; }
-  </style></head><body>${logo}</body></html>`;
-  render(page, touchIcon, 180, 180);
+  const favicon = join(root, "public/favicon.svg");
+  writeFileSync(favicon, logo);
+  execFileSync("magick", ["-background", "none", favicon, "-resize", "180x180", touchIcon]);
   execFileSync("magick", [touchIcon, "-resize", "32x32", join(root, "public/favicon.ico")]);
-  writeFileSync(join(root, "public/favicon.svg"), logo);
 }
 
 function render(html, output, width, height) {
