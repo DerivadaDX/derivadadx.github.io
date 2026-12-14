@@ -58,12 +58,13 @@ tools/               Scripts para automatizar tareas de desarrollo y mantenimien
 ## Imágenes generadas
 
 Los favicons (`public/favicon.svg` y `public/favicon.ico`) y el ícono para iOS (`public/apple-touch-icon.png`) se
-generan a partir de `src/assets/logo.svg` con `node tools/render-images.mjs --icons-only`. Se necesitan Firefox e
-ImageMagick 7 (`magick`).
+generan a partir de `src/assets/logo.svg` con `node tools/render-images.mjs --icons-only`. Para generar los íconos se
+necesita ImageMagick 7 (`magick`).
 
-Sin `--icons-only`, el comando también regenera las vistas previas de links (`public/og/<idioma>.png`). Hay que volver a
-correrlo sin esa opción si cambian el logo, los colores o la descripción del inicio. Si cambia la descripción,
-actualizar primero el texto correspondiente en `descriptions` dentro de `tools/render-images.mjs`.
+Sin `--icons-only`, el comando también regenera las vistas previas de links (`public/og/<idioma>.png`) y requiere
+Firefox además de ImageMagick. Hay que volver a correrlo sin esa opción si cambian el logo, los colores o la descripción
+del inicio. Si cambia la descripción, actualizar primero el texto correspondiente en `descriptions` dentro de
+`tools/render-images.mjs`.
 
 ## Agregar un proyecto
 
