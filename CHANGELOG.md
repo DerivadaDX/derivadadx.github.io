@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.3.2](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.3.1...v2.3.2) (2026-12-14)
+
+### Bug Fixes
+
+* **logo:** se modificó el logo para que tenga los bordes redondeados ([#69](https://github.com/DerivadaDX/derivadadx.github.io/issues/69)) ([9fae732](https://github.com/DerivadaDX/derivadadx.github.io/commit/9fae732bcfe413bc9335bc5e6d9a9fbc997c72a6))
+
 ## [2.3.1](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.3.0...v2.3.1) (2026-12-13)
 
 ## [2.3.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.2.0...v2.3.0) (2026-12-13)
