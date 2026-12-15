@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.4.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.3.2...v2.4.0) (2026-12-15)
+
+### Features
+
+* **projects:** se agregó la ficha de configuración de neovim ([#72](https://github.com/DerivadaDX/derivadadx.github.io/issues/72)) ([1a7b34b](https://github.com/DerivadaDX/derivadadx.github.io/commit/1a7b34bec647c846d0b6b0f86e9e7e4ab7d1856d))
+* **projects:** se agregó la ficha de corne keyboard firmware ([#71](https://github.com/DerivadaDX/derivadadx.github.io/issues/71)) ([71b87f4](https://github.com/DerivadaDX/derivadadx.github.io/commit/71b87f447875e3f4476d713e782ee02fa2dfac60))
+
 ## [2.3.2](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.3.1...v2.3.2) (2026-12-14)
 
 ### Bug Fixes
