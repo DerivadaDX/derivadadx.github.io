@@ -21,5 +21,7 @@ busca soluciones con algoritmos genéticos.
 La desarrollé como software de investigación para el proyecto en el que participo: permite generar instancias
 reproducibles y comparar variantes del algoritmo.
 
+![Cake Cutting CLI genera una instancia de 18 átomos y 3 agentes y encuentra una solución en dos generaciones.](../../../assets/cake-cutting-cli.webp)
+
 Una de las decisiones de diseño más importantes fue cambiar la representación de los individuos a un cromosoma binario,
 lo que redujo la cantidad de individuos generados que no podían ser solución.

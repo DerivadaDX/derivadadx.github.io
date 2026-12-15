@@ -19,5 +19,7 @@ algorithm is known for the general problem, so the tool searches for solutions w
 I built it as research software for the project I'm part of: it generates reproducible instances and compares variants
 of the algorithm.
 
+![Cake Cutting CLI generates an instance with 18 atoms and 3 agents and finds a solution in two generations.](../../../assets/cake-cutting-cli.webp)
+
 One of the most important design decisions was switching the representation of individuals to a binary chromosome, which
 reduced the number of generated individuals that could not be a solution.
