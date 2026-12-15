@@ -327,6 +327,12 @@ main li + li {
   }
 }
 
+main img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 .project-list p {
   margin-bottom: 0;
 }
