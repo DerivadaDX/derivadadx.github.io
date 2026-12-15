@@ -65,6 +65,15 @@ const navItems = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      try {
+        if (location.pathname === "/" && localStorage.getItem("language") === "en") {
+          location.replace("/en/" + location.search + location.hash);
+        }
+      } catch {
+        // Sin almacenamiento disponible se conserva el idioma de la URL.
+      }
+    </script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -152,6 +161,17 @@ const navItems = [
               </ul>
             </nav>
           )}
+          <script is:inline>
+            for (const link of document.querySelectorAll("a.language")) {
+              link.addEventListener("click", () => {
+                try {
+                  localStorage.setItem("language", link.lang);
+                } catch {
+                  // El enlace funciona aunque no se pueda guardar la preferencia.
+                }
+              });
+            }
+          </script>
           <ThemeSelector locale={locale} />
         </div>
       </header>
