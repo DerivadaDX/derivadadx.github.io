@@ -19,8 +19,11 @@ accesos directos y la configuración de la grilla en `localStorage`, en lugar de
 ![Accesos directos agrupados en tres filas y menú para agregar, importar o exportar accesos y configurar la grilla.](../../../assets/browser-homepage.webp)
 
 Con un clic derecho en un espacio vacío puedo agregar un acceso directo o ajustar la cantidad de filas y columnas.
+Cuando agrego un acceso, la página busca automáticamente el ícono del sitio en Icon Horse. Si prefiero usar otro, puedo
+elegir una imagen de mi computadora.
+
 Mientras arrastro un acceso, la grilla me muestra dónde va a quedar si lo suelto. También puedo dejar espacios vacíos
 para separar grupos.
 
-Para llevarme los accesos a otro navegador, los exporto a un archivo JSON y lo importo desde la misma página en el
-otro navegador.
+Para llevarme los accesos a otro navegador, los exporto a un archivo JSON y lo importo desde la misma página en el otro
+navegador.
