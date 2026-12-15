@@ -14,6 +14,8 @@ Lo que más me gusta de mi configuración es cómo está organizada. Dentro de `
 - `config/` para las opciones del editor, los atajos de teclado y los autocomandos.
 - `plugins/` para la configuración de cada plugin. Si un archivo se queda chico, le doy al plugin su propia carpeta.
 
+![Neovim con el árbol de carpetas de Lua a la izquierda, servers_utils.lua abierto a la derecha y el estado de Git en Lualine abajo](../../../assets/nvim-config.webp)
+
 Mi ejemplo favorito es `plugins/nvim_lspconfig/`. En la carpeta `servers/` tengo un archivo Lua por cada servidor de
 lenguaje que personalizo. Si quiero cambiar qué pistas me muestra Go, abro `gopls.lua`. Si quiero ajustar el tipo de
 comillas que me sugiere TypeScript, abro `ts_ls.lua`.

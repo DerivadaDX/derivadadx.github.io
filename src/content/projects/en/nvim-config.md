@@ -14,6 +14,8 @@ What I like most about my setup is how it's organized. I split everything under 
 - `config/` holds editor options, key mappings, and autocommands.
 - `plugins/` holds each plugin's configuration. When a plugin outgrows a single file, I give it its own folder.
 
+![Neovim with the Lua folder tree on the left, servers_utils.lua open on the right, and Git status in Lualine below](../../../assets/nvim-config.webp)
+
 My favorite example is `plugins/nvim_lspconfig/`. Inside `servers/`, I keep one Lua file for each language server I
 customize. To change which inlay hints I see in Go, I open `gopls.lua`. To change the style of quotes TypeScript
 suggests, I open `ts_ls.lua`.
