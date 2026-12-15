@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.5.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.4.0...v2.5.0) (2026-12-15)
+
+### Features
+
+* **i18n:** se agregó la persistencia del idioma elegido ([#76](https://github.com/DerivadaDX/derivadadx.github.io/issues/76)) ([e641cb4](https://github.com/DerivadaDX/derivadadx.github.io/commit/e641cb433697f13b9925a3d17450872bb13ab037))
+* **projects:** se agregó la ficha de browser homepage ([#75](https://github.com/DerivadaDX/derivadadx.github.io/issues/75)) ([de56fc9](https://github.com/DerivadaDX/derivadadx.github.io/commit/de56fc9d1aa1cca8dbdd8bbba741b473c598559a))
+* **projects:** se agregó una captura de terminal a la ficha de Cake Cutting CLI ([#74](https://github.com/DerivadaDX/derivadadx.github.io/issues/74)) ([9a78286](https://github.com/DerivadaDX/derivadadx.github.io/commit/9a7828622446eadaf1e87fec320defcadee721af))
+
 ## [2.4.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.3.2...v2.4.0) (2026-12-15)
 
 ### Features
