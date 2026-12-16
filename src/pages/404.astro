@@ -1,4 +1,5 @@
 ---
+import NotFoundImage from "../assets/404.svg";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
@@ -10,47 +11,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   description="La página solicitada no existe."
   alternates={false}
 >
-  <svg viewBox="0 0 360 216" aria-hidden="true" fill="none" stroke-linecap="round">
-    <defs>
-      <pattern id="grid" width="24" height="24" y="16" patternUnits="userSpaceOnUse">
-        <path d="M0 24V0H24" stroke="var(--border)" stroke-width="1.5"></path>
-      </pattern>
-    </defs>
-    <rect x="12" y="6" width="336" height="200" fill="url(#grid)"></rect>
-    <g stroke="var(--muted)" stroke-width="1.5">
-      <path d="M24 184H336m-7-4 7 4-7 4M96 200V10m-4 7 4-7 4 7"></path>
-      <path d="M96 112H168V184" stroke-dasharray="2 5"></path>
-      <path d="M92 112h8m68 68v8"></path>
-    </g>
-    <g fill="var(--muted)" font-size="17" text-anchor="middle">
-      <text x="332" y="174" font-style="italic">
-        x
-      </text>
-      <text x="110" y="21" font-style="italic">
-        y
-      </text>
-      <text x="83" y="118">
-        1
-      </text>
-      <text x="168" y="203">
-        1
-      </text>
-    </g>
-    <g stroke="var(--accent)" stroke-width="3.5" stroke-linejoin="round">
-      <path d="M74 18 168 112 262 18"></path>
-      <path d="M168 112l-32 32m32-32 32 32" stroke-dasharray="4 6" stroke-width="2"></path>
-    </g>
-    <circle cx="168" cy="112" r="5" fill="var(--accent)"></circle>
-    <g stroke="currentColor">
-      <path d="M216 136l20 10" stroke-width="7"></path>
-      <path d="M233 145l52 26" stroke-width="15"></path>
-      <circle cx="168" cy="112" r="54" stroke-width="5"></circle>
-      <path d="M123 111a45 45 0 0 1 6-22" stroke-width="2"></path>
-    </g>
-    <text x="254" y="95" fill="currentColor" font-size="24">
-      <tspan font-style="italic">f</tspan>′(1) = ?
-    </text>
-  </svg>
+  <NotFoundImage aria-hidden="true" />
   <h1>Página no encontrada</h1>
   <p>
     La página solicitada no existe. <a href="/">Volver al inicio</a>.
