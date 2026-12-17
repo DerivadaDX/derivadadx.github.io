@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.6.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.5.0...v2.6.0) (2026-12-17)
+
+### Features
+
+* **404:** se agregó una ilustración a la página de error ([#78](https://github.com/DerivadaDX/derivadadx.github.io/issues/78)) ([48a6df8](https://github.com/DerivadaDX/derivadadx.github.io/commit/48a6df8a43c6988ab383d3c336a3b54d097679be))
+
+### Code Refactoring
+
+* **404:** se extrajo la imagen de no encontrado a un archivo svg ([#79](https://github.com/DerivadaDX/derivadadx.github.io/issues/79)) ([dfc4539](https://github.com/DerivadaDX/derivadadx.github.io/commit/dfc4539dfc9f295663027bb691fc7bb99ce29f63))
+
 ## [2.5.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.4.0...v2.5.0) (2026-12-15)
 
 ### Features
