@@ -17,6 +17,13 @@ Código fuente de mi sitio web personal, publicado en [derivadadx.com](https://d
 El sitio está en español en `/` y en inglés en `/en/`. Se genera con [Astro](https://astro.build) como HTML y CSS
 estáticos, con JavaScript para la selección del tema, y se publica en GitHub Pages.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/home-dark.webp">
+    <img src="docs/home-light.webp" alt="Página de inicio de DerivadaDX en español, con una presentación personal, enlaces a Proyectos y Sobre mí e íconos de contacto">
+  </picture>
+</p>
+
 ## Requisitos
 
 - Node.js 22.23.4 o superior (la _major version_ está fijada en `.nvmrc`).
