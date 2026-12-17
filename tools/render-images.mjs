@@ -11,38 +11,25 @@ import { pathToFileURL } from "node:url";
 
 const root = resolve(import.meta.dirname, "..");
 const logo = readFileSync(join(root, "src/assets/logo.svg"), "utf8");
-const fontsUrl = pathToFileURL(join(root, "public/fonts")).href;
+const previewStyles = new URL("./preview.css", import.meta.url).href;
 
 const descriptions = {
   es: "Desarrollador de software e investigador en formación. Trabajo con algoritmos genéticos aplicados a problemas de división justa.",
   en: "Software developer and researcher in training. I work with genetic algorithms applied to fair division problems.",
 };
 
-const baseStyles = `
-  @font-face { font-family: "NCM"; src: url("${fontsUrl}/newcm10-book.woff2"); font-weight: 400; }
-  @font-face { font-family: "NCM"; src: url("${fontsUrl}/newcm10-bold.woff2"); font-weight: 700; }
-  html, body { margin: 0; width: 100%; height: 100%; }
-  body {
-    background-color: #f6f5f1;
-    background-image: linear-gradient(rgb(17 19 23 / 6%) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(17 19 23 / 6%) 1px, transparent 1px);
-    color: #111317;
-    font-family: "NCM", serif;
-  }
-`;
-
 function ogPage(locale) {
-  return `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><style>${baseStyles}
-    body { background-size: 42px 42px; display: grid; place-items: center; }
-    .card { box-sizing: border-box; width: 1040px; height: 470px; padding: 56px 64px; display: flex; gap: 56px;
-      align-items: center; background: #fff; border: 2px solid #d7d9dd; border-top: 6px solid #8c2635;
-      border-radius: 28px; box-shadow: 0 16px 48px rgb(17 19 23 / 7%); }
+  const html = `<!doctype html><html lang="${locale}"><head><meta charset="utf-8">
+    <link rel="stylesheet" href="${previewStyles}"><style>
+    body { background-size: 42px 42px; }
+    .card { width: 1040px; height: 470px; padding: 56px 64px; display: flex; gap: 56px; align-items: center; }
     .card svg { width: 260px; height: 260px; flex: none; }
     h1 { margin: 0 0 20px; font-size: 76px; line-height: 1; }
-    p { margin: 0; font-size: 36px; line-height: 1.35; color: #555c68; }
-    .url { margin-top: 28px; font-size: 30px; color: #8c2635; }
+    p { line-height: 1.35; }
+    .url { margin-top: 28px; font-size: 30px; color: var(--accent); }
   </style></head><body><div class="card">${logo}<div><h1>DerivadaDX</h1><p>${descriptions[locale]}</p>
   <p class="url">derivadadx.com${locale === "es" ? "" : "/en/"}</p></div></div></body></html>`;
+  return html;
 }
 
 function renderIcons() {
