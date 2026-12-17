@@ -1,4 +1,3 @@
-// Sirve el sitio generado en dist/ y corre Pa11y sobre todas las páginas del sitemap.
 import { preview } from "astro";
 import pa11y from "pa11y";
 import puppeteer from "puppeteer";

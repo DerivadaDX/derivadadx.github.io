@@ -1,8 +1,3 @@
-// Genera las imágenes estáticas del sitio a partir del logo y de la tipografía:
-//   public/og/<idioma>.png     vista previa de links (1200×630)
-//   public/apple-touch-icon.png ícono para iOS (180×180)
-//   public/favicon.svg e .ico   íconos del navegador
-// Requiere Firefox e ImageMagick. Uso: node tools/render-images.mjs [--icons-only]
 import { execFileSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";

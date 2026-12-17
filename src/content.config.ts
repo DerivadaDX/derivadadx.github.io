@@ -7,7 +7,6 @@ const link = z.object({
   url: z.url(),
 });
 
-/** Proyectos, un archivo por idioma: `src/content/projects/<idioma>/<slug>.md`. */
 const projects = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
   schema: z.object({
@@ -18,7 +17,6 @@ const projects = defineCollection({
   }),
 });
 
-/** Texto de la página "Sobre mí", un archivo por idioma: `src/content/about/<idioma>.md`. */
 const about = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/about" }),
   schema: z.object({
