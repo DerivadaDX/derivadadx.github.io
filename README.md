@@ -10,6 +10,9 @@
   <a href="https://github.com/DerivadaDX/derivadadx.github.io/releases/latest">
     <img src="https://img.shields.io/github/v/release/DerivadaDX/derivadadx.github.io" alt="Último release">
   </a>
+  <a href="#licencia">
+    <img src="https://img.shields.io/badge/code-GPL--3.0--only-blue" alt="Licencia del código: GPL-3.0-only">
+  </a>
 </p>
 
 Código fuente de mi sitio web personal, publicado en [derivadadx.com](https://derivadadx.com).
@@ -94,3 +97,22 @@ El sitio publicado corresponde siempre al último release:
 2. Al mergear ese PR, **Publish release** crea el release en GitHub con las notas del changelog.
 3. **Publish release** dispara **Deploy site**, que genera el sitio desde el tag del release y lo publica en GitHub
    Pages. También se puede ejecutar a mano para volver a publicar un release.
+
+## Licencia
+
+Copyright (c) 2018-2026 Iván Fernández (DerivadaDX)
+
+El **código fuente** del sitio se distribuye bajo la [Licencia Pública General de GNU](LICENSE), exclusivamente en su
+versión 3 (`GPL-3.0-only`). Esto incluye los componentes, las plantillas y las páginas de Astro, el código TypeScript y
+JavaScript, los estilos CSS y los scripts de compilación y automatización.
+
+**Se reservan todos los derechos sobre los siguientes contenidos originales**, que no se distribuyen bajo la GPL:
+
+- La biografía, las descripciones de los proyectos y los demás textos personales, incluso cuando están incluidos en
+  archivos de código.
+- Las fotografías, las capturas de pantalla y las ilustraciones, incluida la de la página 404.
+- El logo de DerivadaDX, los favicons y los demás elementos gráficos de la marca.
+
+Los recursos de terceros conservan sus respectivas licencias. En particular, las variantes de
+[New Computer Modern](public/fonts/README.md) se distribuyen bajo la
+[GUST Font License](public/fonts/LICENSE-NewComputerModern.txt).
