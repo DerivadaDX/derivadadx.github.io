@@ -1,0 +1,28 @@
+---
+interface Props {
+  href: string;
+}
+---
+
+<a href={Astro.props.href}>
+  <svg viewBox="0 0 16 16" aria-hidden="true">
+    <path
+      d="M10 3 5 8l5 5"
+      stroke="currentColor"
+      fill="none"
+      stroke-width="1.6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+  <slot />
+</a>
+
+<style>
+  svg {
+    width: 0.8em;
+    height: 0.8em;
+    vertical-align: -0.08em;
+    margin-right: 0.2em;
+  }
+</style>
