@@ -4,18 +4,15 @@ export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "es";
 
-/** Prefijo de URL de cada idioma: el idioma por defecto vive en la raíz. */
 const prefixes: Record<Locale, string> = {
   es: "",
   en: "/en",
 };
 
-/** Convierte una ruta independiente del idioma (por ejemplo `/about/`) en la ruta del idioma indicado. */
 export function localizePath(path: string, locale: Locale): string {
   return `${prefixes[locale]}${path}`;
 }
 
-/** Valor de `og:locale` de cada idioma. */
 export const ogLocales: Record<Locale, string> = {
   es: "es_AR",
   en: "en_US",

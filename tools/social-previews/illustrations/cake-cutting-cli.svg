@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340">
+  <defs>
+    <g id="atom" stroke="#302a30" stroke-width="1.4" stroke-linejoin="round">
+      <path fill="var(--side)" d="M19 4l91 -68v69l-91 68z"/>
+      <path fill="var(--front)" d="M0 0l19 4v69l-19 -4z"/>
+      <path fill="var(--top)" d="M0 0l91 -68 19 4 -91 68z"/>
+    </g>
+    <g id="four">
+      <use href="#atom"/>
+      <use href="#atom" x="19" y="4"/>
+      <use href="#atom" x="38" y="8"/>
+      <use href="#atom" x="57" y="12"/>
+    </g>
+    <g id="seven">
+      <use href="#four"/>
+      <use href="#atom" x="76" y="16"/>
+      <use href="#atom" x="95" y="20"/>
+      <use href="#atom" x="114" y="24"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="var(--accent)" stroke-dasharray="5 5" stroke-width="2.5">
+    <path d="M162 194L253 126V55"/>
+    <path d="M315 226L406 158V87"/>
+  </g>
+  <use href="#seven" x="19" y="154" style="--side:#812e41;--front:#b74c60;--top:#ecbac1"/>
+  <use href="#seven" x="172" y="186" style="--side:#286664;--front:#459a97;--top:#acdad6"/>
+  <use href="#four" x="325" y="218" style="--side:#a16a2b;--front:#e1a44d;--top:#f7d495"/>
+  <g fill="var(--accent)" font-size="27" text-anchor="middle">
+    <text x="253" y="43">7</text>
+    <text x="406" y="75">14</text>
+  </g>
+  <g fill="white" font-weight="bold" text-anchor="middle" font-size="26">
+    <g transform="translate(85 202)"><circle r="20" fill="#812e41"/><text y="9">3</text></g>
+    <g transform="translate(238 234)"><circle r="20" fill="#286664"/><text y="9">2</text></g>
+    <g transform="translate(363 260)"><circle r="20" fill="#a16a2b"/><text y="9">1</text></g>
+  </g>
+</svg>

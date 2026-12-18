@@ -12,9 +12,7 @@ import { contact, defaultLocale, localizePath, locales, ogLocales, ui, type Loca
 
 interface Props {
   locale: Locale;
-  /** Ruta independiente del idioma, por ejemplo `/about/`. */
   path: string;
-  /** Título de la página; se omite en el inicio. */
   title?: string;
   description: string;
   ogType?: "website" | "article";

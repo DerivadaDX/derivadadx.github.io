@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340">
+  <defs>
+    <pattern id="paper" width="25" height="25" patternUnits="userSpaceOnUse">
+      <rect width="25" height="25" fill="#f6f5f1"/>
+      <path d="M0 25V0H25" fill="none" stroke="#deddd9"/>
+    </pattern>
+  </defs>
+  <rect x="60" y="49" width="414" height="262" rx="16" fill="#dad8d3"/>
+  <rect x="50" y="39" width="414" height="262" rx="16" fill="url(#paper)" stroke="#394150" stroke-width="2.5"/>
+  <g stroke="#394150" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M79 167H434L425 160M434 167L425 174M257 282V58L250 67M257 58L264 67"/>
+    <path d="M157 161V173M357 161V173M251 92H263M251 242H263"/>
+  </g>
+  <path d="M95 107C202 370 312 -36 419 227" fill="none" stroke="#8c2635" stroke-width="6" stroke-linecap="round"/>
+  <path d="M102 269.14L412 64.86" stroke="#267974" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="257" cy="167" r="8" stroke="white" stroke-width="3" fill="#267974"/>
+  <g font-size="28">
+    <text x="379" y="120" fill="#8c2635">f(x)</text>
+    <text x="172" y="263" fill="#246965">f′(0)</text>
+  </g>
+</svg>

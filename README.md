@@ -72,9 +72,9 @@ generan a partir de `src/assets/logo.svg` con `node tools/render-images.mjs --ic
 necesita ImageMagick 7 (`magick`).
 
 Sin `--icons-only`, el comando también regenera las vistas previas de links (`public/og/<idioma>.png`) y requiere
-Firefox además de ImageMagick. Hay que volver a correrlo sin esa opción si cambian el logo, los colores o la descripción
-del inicio. Si cambia la descripción, actualizar primero el texto correspondiente en `descriptions` dentro de
-`tools/render-images.mjs`.
+Puppeteer (instalado con `npm ci`) además de ImageMagick. Hay que volver a correrlo sin esa opción si cambian el logo,
+los colores o la descripción del inicio. Si cambia la descripción, actualizar primero el texto correspondiente en
+`descriptions` dentro de `tools/render-images.mjs`.
 
 ## Agregar un proyecto
 

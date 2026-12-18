@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -40 520 380">
+  <defs>
+    <g id="repeat">
+      <rect width="32" height="48" rx="5" fill="#ecbac1"/>
+      <rect x="36" width="32" height="48" rx="5" fill="#acdad6"/>
+      <rect x="72" width="32" height="48" rx="5" fill="#f7d495"/>
+      <text x="16" y="32">A</text><text x="52" y="32">C</text><text x="88" y="32">T</text>
+    </g>
+    <g id="pair" stroke-width="5" stroke-linecap="round">
+      <path d="M0 0V29" stroke="#b74c60"/><path d="M0 36V65" stroke="#307b78"/>
+    </g>
+    <g id="twist">
+      <use href="#pair" x="12" transform="translate(0 4) scale(1 .88)"/>
+      <use href="#pair" x="28" transform="translate(0 11) scale(1 .66)"/>
+      <use href="#pair" x="44" transform="translate(0 24) scale(1 .26)"/>
+      <use href="#pair" x="66" transform="translate(0 41) scale(1 -.26)"/>
+      <use href="#pair" x="82" transform="translate(0 54) scale(1 -.66)"/>
+      <use href="#pair" x="98" transform="translate(0 61) scale(1 -.88)"/>
+      <g fill="none" stroke-width="8" stroke-linecap="round">
+        <path d="M0 0C46 0 64 65 110 65" stroke="#812e41"/>
+        <path d="M0 65C46 65 64 0 110 0" stroke="#235957"/>
+      </g>
+    </g>
+  </defs>
+  <g transform="translate(40 58)">
+    <use href="#twist"/><use href="#twist" transform="translate(110 65) scale(1 -1)"/>
+    <use href="#twist" x="220"/><use href="#twist" transform="translate(330 65) scale(1 -1)"/>
+  </g>
+  <g stroke="#89939f" stroke-width="2" stroke-dasharray="5 5">
+    <path d="M40 138V185M480 138V185"/>
+  </g>
+  <g transform="translate(46 193)" font-family="monospace" font-weight="bold" font-size="24" fill="#273346" text-anchor="middle">
+    <use href="#repeat"/><use href="#repeat" x="144"/><use href="#repeat" x="324"/>
+    <text x="124" y="32">G</text><text x="268" y="32">G</text><text x="304" y="32">T</text>
+    <path d="M0 60V69H104V60M144 60V69H248V60M324 60V69H428V60" fill="none" stroke="#8c2635" stroke-width="3"/>
+  </g>
+</svg>

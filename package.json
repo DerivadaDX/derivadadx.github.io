@@ -12,6 +12,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "social-previews": "node tools/social-previews/generate.mjs",
     "check": "astro check",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
