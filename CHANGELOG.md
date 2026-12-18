@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.7.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.6.0...v2.7.0) (2026-12-18)
+
+### Features
+
+* **enlaces:** se agregó la apertura de enlaces externos en una pestaña nueva ([#85](https://github.com/DerivadaDX/derivadadx.github.io/issues/85)) ([464daaa](https://github.com/DerivadaDX/derivadadx.github.io/commit/464daaaf2ea89ec8e6712c634338c924544d73e7))
+
 ## [2.6.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.5.0...v2.6.0) (2026-12-17)
 
 ### Features
