@@ -19,7 +19,7 @@
   <use href="#tile" x="312" y="198" fill="white" stroke-dasharray="6 5"/>
   <g fill="none" stroke="#283646" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
     <rect x="132" y="125" width="42" height="30" rx="4"/>
-    <path d="M133 128L153 143L173 128M240 150V130L258 124V144"/>
+    <path d="M133 128L153 143L173 128"/>
     <path d="M341 127L328 140L341 153M361 127L374 140L361 153M355 122L347 158"/>
     <path d="M132 236L153 218L174 236M138 232V254H168V232"/>
     <circle cx="252" cy="237" r="19"/><ellipse cx="252" cy="237" rx="8" ry="19"/>
@@ -27,6 +27,8 @@
     <path fill="white" d="M359 246L379 303L389 284L409 304L419 294L399 274L420 268Z"/>
   </g>
   <g fill="#283646">
-    <ellipse cx="233" cy="151" rx="9" ry="7"/><ellipse cx="251" cy="145" rx="9" ry="7"/>
+    <path d="M243 128L268 121V146H265V129L246 134V152H243Z"/>
+    <ellipse cx="239.5" cy="153.5" rx="7" ry="5" transform="rotate(-24 239.5 153.5)"/>
+    <ellipse cx="261.5" cy="147.5" rx="7" ry="5" transform="rotate(-24 261.5 147.5)"/>
   </g>
 </svg>
