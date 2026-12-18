@@ -3,5 +3,30 @@
     "title": "Cake Cutting CLI",
     "description": "Finding envy-free divisions of a discrete cake with genetic algorithms.",
     "illustration": "cake-cutting-cli.svg"
+  },
+  "cake-cutting-genomic-fragments-a2b2c-2026": {
+    "title": "Genomic Fragments",
+    "description": "A research poster on fair division of genomic strands with repeated sequences.",
+    "illustration": "genomic-fragments.svg"
+  },
+  "browser-homepage": {
+    "title": "Browser Homepage",
+    "description": "A local start page with a customizable grid of shortcuts for your browser.",
+    "illustration": "browser-homepage.svg"
+  },
+  "corne-keyboard-firmware": {
+    "title": "Corne Firmware",
+    "description": "Four layers on 42 keys. My QMK and Vial setup for the Corne split keyboard.",
+    "illustration": "corne-keyboard-firmware.svg"
+  },
+  "nvim-config": {
+    "title": "Neovim Config",
+    "description": "My LazyVim setup, with custom Lua commands and a Git-aware status line.",
+    "illustration": "nvim-config.svg"
+  },
+  "derivadadx.github.io": {
+    "title": "derivadadx.com",
+    "description": "My software projects and research on fair division.",
+    "illustration": "personal-website.svg"
   }
 }

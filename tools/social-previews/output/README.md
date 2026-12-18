@@ -2,9 +2,14 @@
 
 GitHub usa estas imágenes al compartir el enlace de un repositorio. Cada PNG mide 1280 × 640 píxeles.
 
-| Repositorio                                                    | Imagen                                       |
-| -------------------------------------------------------------- | -------------------------------------------- |
-| [CakeCuttingCLI](https://github.com/DerivadaDX/CakeCuttingCLI) | [cake-cutting-cli.png](cake-cutting-cli.png) |
+| Repositorio                                                                                                          | Imagen                                                     |
+| -------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| [CakeCuttingCLI](https://github.com/DerivadaDX/CakeCuttingCLI)                                                       | [cake-cutting-cli.png](cake-cutting-cli.png)               |
+| [cake-cutting-genomic-fragments-a2b2c-2026](https://github.com/DerivadaDX/cake-cutting-genomic-fragments-a2b2c-2026) | [genomic-fragments.png](genomic-fragments.png)             |
+| [browser-homepage](https://github.com/DerivadaDX/browser-homepage)                                                   | [browser-homepage.png](browser-homepage.png)               |
+| [corne-keyboard-firmware](https://github.com/DerivadaDX/corne-keyboard-firmware)                                     | [corne-keyboard-firmware.png](corne-keyboard-firmware.png) |
+| [nvim-config](https://github.com/DerivadaDX/nvim-config)                                                             | [nvim-config.png](nvim-config.png)                         |
+| [derivadadx.github.io](https://github.com/DerivadaDX/derivadadx.github.io)                                           | [personal-website.png](personal-website.png)               |
 
 ## Regenerar las imágenes
 

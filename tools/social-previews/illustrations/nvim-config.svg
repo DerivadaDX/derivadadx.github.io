@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340">
+  <rect x="42" y="45" width="448" height="266" rx="15" fill="#a4b5bd"/>
+  <rect x="34" y="37" width="448" height="266" rx="15" fill="#1e2024"/>
+  <path fill="#34383e" d="M35 78H481V115H35Z"/>
+  <g font-family="monospace" font-size="20">
+    <text x="60" y="64" fill="#9fcac7">init.lua</text>
+    <g fill="#9298a0" text-anchor="end">
+      <text x="68" y="103">1</text><text x="68" y="137">2</text>
+      <text x="68" y="171">3</text><text x="68" y="205">4</text><text x="68" y="239">5</text>
+    </g>
+    <g fill="#e5e7eb">
+      <text x="94" y="103"><tspan fill="#c8a1cf">local</tspan> <tspan fill="#9fcac7">opt</tspan> = vim.opt</text>
+      <text x="94" y="171">opt.number = <tspan fill="#e3b175">true</tspan></text>
+      <text x="94" y="205">opt.shiftwidth = <tspan fill="#e3b175">2</tspan></text>
+      <text x="94" y="239">opt.expandtab = <tspan fill="#e3b175">true</tspan></text>
+    </g>
+    <rect x="94" y="83" width="12" height="25" fill="#f2f4f8"/>
+    <text x="94" y="103" fill="#202328">l</text>
+    <path fill="#424855" d="M34 260H482V288Q482 303 467 303H49Q34 303 34 288Z"/>
+    <path fill="#9fcac7" d="M34 260H140L161 281L140 303H49Q34 303 34 288Z"/>
+    <text x="51" y="289" font-weight="bold" fill="#202328">NORMAL</text>
+    <path d="M186 290V271M186 285Q201 285 201 274" stroke="white" stroke-width="2.5" fill="none"/>
+    <g fill="white">
+      <circle cx="186" cy="271" r="3.5"/><circle cx="201" cy="274" r="3.5"/><circle cx="186" cy="290" r="3.5"/>
+      <text x="214" y="288">main</text><text x="421" y="288">Lua</text>
+    </g>
+  </g>
+</svg>
