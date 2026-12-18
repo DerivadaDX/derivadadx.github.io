@@ -7,6 +7,8 @@ import { pathToFileURL } from "node:url";
 const root = resolve(import.meta.dirname, "..");
 const logo = readFileSync(join(root, "src/assets/logo.svg"), "utf8");
 const previewStyles = new URL("./preview.css", import.meta.url).href;
+const OG_VIEWPORT = { width: 1200, height: 630 };
+const OG_DIRECTORY = join(root, "public/og");
 
 const descriptions = {
   es: "Desarrollador de software e investigador en formación. Trabajo con algoritmos genéticos aplicados a problemas de división justa.",
@@ -35,36 +37,40 @@ function renderIcons() {
   execFileSync("magick", [touchIcon, "-resize", "32x32", join(root, "public/favicon.ico")]);
 }
 
-function render(html, output, width, height) {
-  const dir = mkdtempSync(join(tmpdir(), "render-images-"));
+async function renderOgImage(page, locale) {
+  const html = ogPage(locale);
+  const outputPath = join(OG_DIRECTORY, `${locale}.png`);
+  const directory = mkdtempSync(join(tmpdir(), "render-images-"));
   try {
-    const page = join(dir, "page.html");
-    const profile = join(dir, "profile");
-    mkdirSync(profile);
-    writeFileSync(page, html);
-    execFileSync(
-      "firefox",
-      [
-        "--headless",
-        "--profile",
-        profile,
-        `--window-size=${width},${height}`,
-        "--screenshot",
-        output,
-        pathToFileURL(page).href,
-      ],
-      { stdio: "ignore", timeout: 60_000 },
-    );
-    console.log(`Generado ${output}`);
+    const htmlPath = join(directory, "page.html");
+    writeFileSync(htmlPath, html);
+    await page.goto(pathToFileURL(htmlPath).href);
+    await page.evaluate(() => document.fonts.ready);
+    await page.screenshot({ path: outputPath });
+    console.log(`Generado ${outputPath}`);
   } finally {
-    rmSync(dir, { recursive: true, force: true });
+    rmSync(directory, { recursive: true, force: true });
   }
 }
 
-renderIcons();
-if (!process.argv.includes("--icons-only")) {
-  mkdirSync(join(root, "public/og"), { recursive: true });
-  for (const locale of ["es", "en"]) {
-    render(ogPage(locale), join(root, `public/og/${locale}.png`), 1200, 630);
+async function renderOgImages() {
+  const { default: puppeteer } = await import("puppeteer");
+  mkdirSync(OG_DIRECTORY, { recursive: true });
+  const browser = await puppeteer.launch();
+  try {
+    const page = await browser.newPage();
+    await page.setViewport(OG_VIEWPORT);
+    for (const locale of Object.keys(descriptions)) {
+      await renderOgImage(page, locale);
+    }
+  } finally {
+    await browser.close();
   }
 }
+
+async function main() {
+  renderIcons();
+  if (!process.argv.includes("--icons-only")) await renderOgImages();
+}
+
+await main();
