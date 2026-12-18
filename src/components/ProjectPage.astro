@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import BackLink from "./BackLink.astro";
 import { localizePath, locales, ui, type Locale } from "../i18n";
 import { projectSlug, type Project } from "../projects";
 import { getExternalLinkAttributes } from "../links.mjs";
@@ -29,7 +30,7 @@ const availableIn = (await getCollection("projects", (entry) => projectSlug(entr
   fallbackPath="/projects/"
 >
   <p class="breadcrumb">
-    <a href={localizePath("/projects/", locale)}>{t.projects}</a>
+    <BackLink href={localizePath("/projects/", locale)}>{t.projects}</BackLink>
   </p>
   <h1>{project.data.title}</h1>
   <p class="lead">{project.data.summary}</p>
