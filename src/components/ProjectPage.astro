@@ -3,6 +3,7 @@ import { getCollection, render } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { localizePath, locales, ui, type Locale } from "../i18n";
 import { projectSlug, type Project } from "../projects";
+import { getExternalLinkAttributes } from "../links.mjs";
 
 interface Props {
   locale: Locale;
@@ -36,7 +37,9 @@ const availableIn = (await getCollection("projects", (entry) => projectSlug(entr
   <ul>
     {project.data.links.map((link) => (
       <li>
-        <a href={link.url}>{link.label}</a>
+        <a href={link.url} {...getExternalLinkAttributes(link.url, Astro.site)}>
+          {link.label}
+        </a>
       </li>
     ))}
   </ul>
