@@ -16,6 +16,10 @@ every time I wanted to change a link.
 I wanted to open the page by double-clicking `index.html` without having to start a server. So I chose to store my
 shortcuts and grid settings in `localStorage` rather than use a database.
 
+To organize the code by component, I wrote a build script that replaces custom tags with each component’s HTML and
+references to its CSS and JavaScript files. That let me keep all three files together in one folder per component
+without relying on a framework.
+
 ![Shortcuts grouped into three rows beside a menu for adding, importing or exporting shortcuts and adjusting the grid.](../../../assets/browser-homepage.webp)
 
 I can right-click an empty spot to add a shortcut or change the number of rows and columns. When I add a shortcut, the

@@ -16,6 +16,10 @@ alcanzaba, pero con el tiempo se me hizo incómodo tener que editar el código c
 Quería poder abrir la página con un doble clic en `index.html`, sin levantar un servidor. Por eso elegí guardar los
 accesos directos y la configuración de la grilla en `localStorage`, en lugar de usar una base de datos.
 
+Para organizar el código por componentes, escribí un script de build que reemplaza etiquetas personalizadas por el HTML
+de cada componente y las referencias a sus archivos CSS y JavaScript. Así pude mantener los tres archivos juntos en una
+carpeta por componente, sin depender de un framework.
+
 ![Accesos directos agrupados en tres filas y menú para agregar, importar o exportar accesos y configurar la grilla.](../../../assets/browser-homepage.webp)
 
 Con un clic derecho en un espacio vacío puedo agregar un acceso directo o ajustar la cantidad de filas y columnas.
