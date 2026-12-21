@@ -17,8 +17,9 @@ Quería poder abrir la página con un doble clic en `index.html`, sin levantar u
 accesos directos y la configuración de la grilla en `localStorage`, en lugar de usar una base de datos.
 
 Para organizar el código por componentes, escribí un script de build que reemplaza etiquetas personalizadas por el HTML
-de cada componente y las referencias a sus archivos CSS y JavaScript. Así pude mantener los tres archivos juntos en una
-carpeta por componente, sin depender de un framework.
+de cada componente y las referencias a sus archivos CSS y JavaScript. En un archivo de configuración defino qué archivos
+pertenecen a cada componente y qué etiqueta le corresponde. Así pude organizar cada componente en su propia carpeta, sin
+depender de un framework.
 
 ![Accesos directos agrupados en tres filas y menú para agregar, importar o exportar accesos y configurar la grilla.](../../../assets/browser-homepage.webp)
 
