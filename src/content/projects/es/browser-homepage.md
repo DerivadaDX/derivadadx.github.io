@@ -21,7 +21,7 @@ de cada componente y las referencias a sus archivos CSS y JavaScript. En un arch
 pertenecen a cada componente y qué etiqueta le corresponde. Así pude organizar cada componente en su propia carpeta, sin
 depender de un framework.
 
-![Accesos directos agrupados en tres filas y menú para agregar, importar o exportar accesos y configurar la grilla.](../../../assets/browser-homepage.webp)
+![Accesos directos agrupados en tres filas y menú para agregar, importar o exportar accesos, configurar la grilla y elegir el tema, con el submenú de temas desplegado.](../../../assets/browser-homepage.webp)
 
 Con un clic derecho en un espacio vacío puedo agregar un acceso directo o ajustar la cantidad de filas y columnas.
 Cuando agrego un acceso, la página busca automáticamente el ícono del sitio en Icon Horse. Si prefiero usar otro, puedo
