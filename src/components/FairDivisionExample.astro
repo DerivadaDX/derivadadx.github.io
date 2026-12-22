@@ -1,0 +1,44 @@
+---
+import CakeTable from "./CakeTable.astro";
+import type { Locale } from "../i18n";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+const text = {
+  es: {
+    title: "¿Qué es una división justa?",
+    values: "Facu y Sofi quieren dividir una torta, pero no valoran igual cada porción:",
+    valuesCaption: "Valor que Facu y Sofi le dan a cada porción",
+    half: "Si la dividimos a la mitad, no funciona: los dos prefieren la misma parte.",
+    halfCaption: "Torta dividida a la mitad",
+    fair: "Si la dividimos después de la segunda porción, funciona: cada uno prefiere una parte distinta.",
+    fairCaption: "Torta dividida después de la segunda porción",
+    closing:
+      "Con seis porciones y dos personas se resuelve a mano. Con más, las combinaciones crecen muy rápido: ahí entran los algoritmos genéticos.",
+  },
+  en: {
+    title: "What is fair division?",
+    values: "Bob and Alice want to divide a cake, but they don’t value each slice the same:",
+    valuesCaption: "How much Bob and Alice value each slice",
+    half: "If we divide it in half, it doesn’t work: they both prefer the same part.",
+    halfCaption: "Cake divided in half",
+    fair: "If we divide it after the second slice, it works: each of them prefers a different part.",
+    fairCaption: "Cake divided after the second slice",
+    closing:
+      "With six slices and two people, you can solve it by hand. With more, the combinations grow very quickly: that’s where genetic algorithms come in.",
+  },
+}[locale];
+---
+
+<h2>{text.title}</h2>
+<p>{text.values}</p>
+<CakeTable locale={locale} caption={text.valuesCaption} />
+<p>{text.half}</p>
+<CakeTable locale={locale} caption={text.halfCaption} cut={3} />
+<p>{text.fair}</p>
+<CakeTable locale={locale} caption={text.fairCaption} cut={2} />
+<p>{text.closing}</p>
