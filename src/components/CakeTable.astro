@@ -10,9 +10,14 @@ interface Props {
 
 const { locale, caption, cut } = Astro.props;
 
+const names = {
+  es: ["Facu", "Sofi"],
+  en: ["Bob", "Alice"],
+}[locale];
+
 const people = [
-  { name: "Caro", values: [3, 3, 1, 1, 1, 1] },
-  { name: "Nico", values: [2, 2, 2, 2, 1, 1] },
+  { name: names[0], values: [3, 3, 1, 1, 1, 1] },
+  { name: names[1], values: [2, 2, 2, 2, 1, 1] },
 ];
 
 const text = {
