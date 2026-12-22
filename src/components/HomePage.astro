@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import FairDivisionExample from "./FairDivisionExample.astro";
 import type { Locale } from "../i18n";
 
 interface Props {
@@ -17,4 +18,5 @@ const intro = {
 <BaseLayout locale={locale} path="/" description={intro}>
   <h1>DerivadaDX</h1>
   <p class="lead">{intro}</p>
+  <FairDivisionExample locale={locale} />
 </BaseLayout>

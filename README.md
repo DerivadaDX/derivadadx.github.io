@@ -23,7 +23,7 @@ estáticos, con JavaScript para la selección del tema, y se publica en GitHub P
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/home-dark.webp">
-    <img src="docs/home-light.webp" alt="Página de inicio de DerivadaDX en español, con una presentación personal, enlaces a Proyectos y Sobre mí e íconos de contacto">
+    <img src="docs/home-light.webp" alt="Página de inicio de DerivadaDX en español, con una presentación personal, un ejemplo de división justa, enlaces a Proyectos y Sobre mí e íconos de contacto">
   </picture>
 </p>
 
