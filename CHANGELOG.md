@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.7.2](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.7.1...v2.7.2) (2026-12-22)
+
+### Bug Fixes
+
+* **proyectos:** se actualizó la captura de browser homepage con el selector de temas ([#89](https://github.com/DerivadaDX/derivadadx.github.io/issues/89)) ([c4517e2](https://github.com/DerivadaDX/derivadadx.github.io/commit/c4517e284b2c52770cc0ae59ee03891f3750e82e))
+* **proyectos:** se actualizó la ficha de corne keyboard firmware con las capas y la configuración actual de tab ([#90](https://github.com/DerivadaDX/derivadadx.github.io/issues/90)) ([e77228f](https://github.com/DerivadaDX/derivadadx.github.io/commit/e77228fe1a6d175cbd9dd5fc7fc8a8df4cfa8af8))
+
 ## [2.7.1](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.7.0...v2.7.1) (2026-12-21)
 
 ## [2.7.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.6.0...v2.7.0) (2026-12-18)
