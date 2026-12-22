@@ -30,15 +30,14 @@ presionando.
 
 Para tener a mano todas las funciones que necesito con solo 42 teclas, uso cuatro capas:
 
-- **Capa 0:** letras y teclas de uso cotidiano.
-- **Capa 1:** fila de números y sus símbolos, navegación y teclas como Impr Pant y Bloq Mayús.
-- **Capa 2:** teclas de función y símbolos especiales.
-- **Capa 3:** teclado numérico.
+- **Capa 0, Letters:** letras y teclas de uso cotidiano.
+- **Capa 1, Nav:** fila de números y sus símbolos, navegación y teclas como Impr Pant y Bloq Mayús.
+- **Capa 2, Sym:** teclas de función y símbolos especiales.
+- **Capa 3, Numpad:** teclado numérico.
 
-También quería probar _Tap Dance_, una función que no estaba disponible en el firmware original. Mientras me
-acostumbraba al teclado, probé varias combinaciones en Vial. Hoy solo uso una: si toco Tab y la suelto, funciona como
-Tab. Si la mantengo presionada, funciona como Alt derecho, que uso para escribir `@`.
+Mientras me acostumbraba al teclado, probé en Vial varias formas de darle dos funciones a una misma tecla. Hoy solo uso
+una: si toco Tab y la suelto, funciona como Tab. Si la mantengo presionada, funciona como Alt derecho, que uso para
+escribir `@`.
 
 Si algún día necesito otro Corne, quiero poder configurarlo sin tener que empezar de cero. Por eso guardo la
-distribución de las cuatro capas en el repositorio y uso Docker para compilar el firmware. Todavía me queda un ajuste
-manual: configurar _Tap Dance_ en Vial.
+distribución de las cuatro capas en el repositorio y uso Docker para compilar el firmware.
