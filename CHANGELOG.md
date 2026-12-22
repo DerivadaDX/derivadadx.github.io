@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.8.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.7.2...v2.8.0) (2026-12-22)
+
+### Features
+
+* **inicio:** se agregó contenido a la página de inicio ([#92](https://github.com/DerivadaDX/derivadadx.github.io/issues/92)) ([f78765f](https://github.com/DerivadaDX/derivadadx.github.io/commit/f78765f421ed2fe5ceb02579154974edfdf71824))
+
 ## [2.7.2](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.7.1...v2.7.2) (2026-12-22)
 
 ### Bug Fixes
