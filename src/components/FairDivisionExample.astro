@@ -1,4 +1,5 @@
 ---
+import CakeTable from "./CakeTable.astro";
 import type { Locale } from "../i18n";
 
 interface Props {
@@ -7,126 +8,32 @@ interface Props {
 
 const { locale } = Astro.props;
 
-const people = [
-  { name: "Caro", values: [3, 3, 1, 1, 1, 1], share: [0, 1] },
-  { name: "Nico", values: [2, 2, 2, 2, 1, 1], share: [2, 3, 4, 5] },
-];
-
 const text = {
   es: {
     title: "¿Qué es una división justa?",
-    intro: "Caro y Nico quieren repartirse una torta de seis porciones, pero no valoran igual cada una:",
-    caption: "Valor que Caro y Nico le dan a cada porción",
-    person: "Persona",
-    slice: "Porción",
-    solution:
-      "Si cortan al medio, alguien va a preferir la parte del otro. En cambio, si cortan después de la segunda porción, Caro se queda con las dos primeras y Nico con el resto. Para cada uno, su parte vale 6 y la del otro, 4.",
-    closing:
-      "Con seis porciones y dos personas se resuelve a mano. Con más, las combinaciones crecen muy rápido: ahí entran los algoritmos genéticos.",
+    values: "Caro y Nico quieren dividir una torta, pero no valoran igual cada porción:",
+    valuesCaption: "Valor que Caro y Nico le dan a cada porción",
+    half: "Si la dividimos a la mitad, no funciona: los dos prefieren la misma parte.",
+    halfCaption: "Torta dividida a la mitad",
+    fair: "Si la dividimos después de la segunda porción, funciona: cada uno prefiere una parte distinta.",
+    fairCaption: "Torta dividida después de la segunda porción",
   },
   en: {
     title: "What is fair division?",
-    intro: "Caro and Nico want to share a cake made of six slices, but they don’t value each slice the same:",
-    caption: "How much Caro and Nico value each slice",
-    person: "Person",
-    slice: "Slice",
-    solution:
-      "If they cut it in the middle, someone will prefer the other’s share. But if they cut after the second slice, Caro gets the first two and Nico gets the rest. To each of them, their own share is worth 6 and the other’s is worth 4.",
-    closing:
-      "With six slices and two people, you can solve it by hand. With more, the combinations grow very quickly: that’s where genetic algorithms come in.",
+    values: "Caro and Nico want to divide a cake, but they don’t value each slice the same:",
+    valuesCaption: "How much Caro and Nico value each slice",
+    half: "If we divide it in half, it doesn’t work: they both prefer the same part.",
+    halfCaption: "Cake divided in half",
+    fair: "If we divide it after the second slice, it works: each of them prefers a different part.",
+    fairCaption: "Cake divided after the second slice",
   },
 }[locale];
 ---
 
 <h2>{text.title}</h2>
-<p>{text.intro}</p>
-<table class="cake">
-  <caption class="visually-hidden">{text.caption}</caption>
-  <thead>
-    <tr>
-      <th scope="col">
-        <span class="visually-hidden">{text.person}</span>
-      </th>
-      {people[0].values.map((_, index) => (
-        <th scope="col">
-          <span class="visually-hidden">{text.slice} </span>
-          {index + 1}
-        </th>
-      ))}
-    </tr>
-  </thead>
-  <tbody>
-    {people.map(({ name, values, share }) => (
-      <tr>
-        <th scope="row">{name}</th>
-        {values.map((value, index) => (
-          <td>
-            <span class:list={["slice", { share: share.includes(index) }]}>{value}</span>
-          </td>
-        ))}
-      </tr>
-    ))}
-  </tbody>
-</table>
-<p>{text.solution}</p>
-<p>{text.closing}</p>
-
-<style>
-  .cake {
-    width: 100%;
-    max-width: 32rem;
-    margin: 1.5rem auto;
-    table-layout: fixed;
-    border-collapse: separate;
-    border-spacing: 0 0.5rem;
-    text-align: center;
-  }
-
-  .cake thead th {
-    color: var(--muted);
-    font-weight: 400;
-    font-size: 0.8em;
-  }
-
-  .cake th:first-child {
-    width: 22%;
-    text-align: left;
-  }
-
-  .cake td {
-    padding: 0;
-  }
-
-  .slice {
-    display: block;
-    padding: 0.5rem 0;
-    outline: 1px solid var(--border);
-    outline-offset: -1px;
-    color: var(--muted);
-  }
-
-  .slice.share {
-    background: var(--accent-surface);
-    outline: 2px solid var(--accent);
-    outline-offset: -2px;
-    color: var(--text);
-    font-weight: 700;
-  }
-
-  /* El corte pasa entre la segunda y la tercera porción. */
-  .cake tr > :nth-child(3) {
-    padding-right: 0.4rem;
-  }
-
-  .cake tr > :nth-child(4) {
-    position: relative;
-    padding-left: 0.4rem;
-  }
-
-  .cake tr > :nth-child(4)::before {
-    position: absolute;
-    inset: -0.25rem auto -0.25rem -1px;
-    border-left: 2px dashed var(--text);
-    content: "";
-  }
-</style>
+<p>{text.values}</p>
+<CakeTable locale={locale} caption={text.valuesCaption} />
+<p>{text.half}</p>
+<CakeTable locale={locale} caption={text.halfCaption} cut={3} />
+<p>{text.fair}</p>
+<CakeTable locale={locale} caption={text.fairCaption} cut={2} />
