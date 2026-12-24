@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.9.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.8.0...v2.9.0) (2026-12-24)
+
+### Features
+
+* **adivinar-el-numero:** se agregó la política de privacidad de la app ([#94](https://github.com/DerivadaDX/derivadadx.github.io/issues/94)) ([2a5fd59](https://github.com/DerivadaDX/derivadadx.github.io/commit/2a5fd59c80d65ace61991c68ef1f78899ae46a14))
+
 ## [2.8.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.7.2...v2.8.0) (2026-12-22)
 
 ### Features
