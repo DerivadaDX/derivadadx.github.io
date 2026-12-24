@@ -53,7 +53,7 @@ El servidor de desarrollo queda disponible en `http://localhost:4321`.
 ```text
 src/
   assets/            Recursos que se importan desde el código y se procesan al generar el sitio.
-  content/           Textos en Markdown: "Sobre mí" y proyectos, un archivo por idioma.
+  content/           Textos en Markdown: "Sobre mí", proyectos y políticas de privacidad, un archivo por idioma.
   components/        Páginas y componentes reutilizables.
   layouts/           Layout base: idioma, metadatos, navegación y pie.
   pages/             Rutas en español, las de inglés están en pages/en/.

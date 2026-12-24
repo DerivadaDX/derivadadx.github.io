@@ -1,0 +1,24 @@
+---
+import { getEntry, render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n";
+
+interface Props {
+  app: string;
+  locale: Locale;
+}
+
+const { app, locale } = Astro.props;
+const entry = await getEntry("privacy", `${app}/${locale}`);
+
+if (!entry) {
+  throw new Error(`Falta la política de privacidad de ${app} para el idioma ${locale}`);
+}
+
+const { Content } = await render(entry);
+---
+
+<BaseLayout locale={locale} path={`/${app}/privacy/`} title={entry.data.title} description={entry.data.description}>
+  <h1>{entry.data.title}</h1>
+  <Content />
+</BaseLayout>

@@ -25,4 +25,12 @@ const about = defineCollection({
   }),
 });
 
-export const collections = { projects, about };
+const privacy = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/privacy" }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+  }),
+});
+
+export const collections = { projects, about, privacy };
