@@ -1,9 +1,6 @@
 <h1 align="center">derivadadx.com</h1>
 
 <p align="center">
-  <a href="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/ci.yml">
-    <img src="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI">
-  </a>
   <a href="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/deploy-site.yml">
     <img src="https://github.com/DerivadaDX/derivadadx.github.io/actions/workflows/deploy-site.yml/badge.svg" alt="Despliegue en GitHub Pages">
   </a>
@@ -84,9 +81,9 @@ falta una de las versiones, el selector de idioma lleva al listado de proyectos 
 
 ## Calidad
 
-Cada pull request y cada push a `main` corren el workflow `CI`, que verifica el formato, los tipos, el build, la validez
-del HTML generado, que no haya links internos rotos y la accesibilidad (WCAG 2 AA) de cada página. El check es
-obligatorio para mergear en `main`.
+Cada pull request corre el workflow `CI`, que verifica el formato, los tipos, el build, la validez del HTML generado,
+que no haya links internos rotos y la accesibilidad (WCAG 2 AA) de cada página. Para mergear en `main`, el check tiene
+que pasar y la rama tiene que estar al día.
 
 ## Releases y deploy
 
