@@ -41,10 +41,11 @@
   },
   "overrides": {
     "svgo": {
+      "css-select": "^7.0.0",
       "css-what": "8.1.0"
     },
     "linkinator": {
-      "glob": "^14.0.9"
+      "glob": "^15.0.14"
     }
   },
   "allowScripts": {
