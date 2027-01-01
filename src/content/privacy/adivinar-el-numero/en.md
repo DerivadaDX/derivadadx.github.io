@@ -23,7 +23,7 @@ not receive this data.
 
 ## Google Play
 
-If you install the app from Google Play, Google may collect data under its
+If the app is installed from Google Play, Google may collect data under its
 [privacy policy](https://policies.google.com/privacy?hl=en).
 
 ## Changes
@@ -32,4 +32,4 @@ If this policy changes, the new version will be published on this page.
 
 ## Contact
 
-If you have any questions, you can write to [derivadadx@gmail.com](mailto:derivadadx@gmail.com).
+Questions can be sent to [derivadadx@gmail.com](mailto:derivadadx@gmail.com).

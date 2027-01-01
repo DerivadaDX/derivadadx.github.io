@@ -23,7 +23,7 @@ del usuario. El desarrollador no recibe estos datos.
 
 ## Google Play
 
-Si instalás la app desde Google Play, Google puede recopilar datos según su
+Si la app se instala desde Google Play, Google puede recopilar datos según su
 [política de privacidad](https://policies.google.com/privacy?hl=es).
 
 ## Cambios
@@ -32,4 +32,4 @@ Si esta política cambia, la nueva versión se publicará en esta página.
 
 ## Contacto
 
-Por cualquier consulta, podés escribir a [derivadadx@gmail.com](mailto:derivadadx@gmail.com).
+Por cualquier consulta, escribir a [derivadadx@gmail.com](mailto:derivadadx@gmail.com).
