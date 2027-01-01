@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.10.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.9.0...v2.10.0) (2027-01-01)
+
+### Features
+
+* **proyectos:** se agregó la ficha de adivinar el número ([#100](https://github.com/DerivadaDX/derivadadx.github.io/issues/100)) ([013c681](https://github.com/DerivadaDX/derivadadx.github.io/commit/013c681df5bbde435bcf80b387d0ecd93f1ea33d))
+
+### Bug Fixes
+
+* **adivinar-el-numero:** se actualizó la política de privacidad con el guardado de la partida ([#101](https://github.com/DerivadaDX/derivadadx.github.io/issues/101)) ([378514f](https://github.com/DerivadaDX/derivadadx.github.io/commit/378514f14b1c991e08bd88793c61f10313b769ad))
+
 ## [2.9.0](https://github.com/DerivadaDX/derivadadx.github.io/compare/v2.8.0...v2.9.0) (2026-12-24)
 
 ### Features
