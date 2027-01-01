@@ -2,7 +2,7 @@
 title: Corne Keyboard Firmware
 summary: >-
   My QMK and Vial setup for the Corne, a 42-key split mechanical keyboard.
-order: 2
+order: 3
 links:
   - label: Code on GitHub
     url: https://github.com/DerivadaDX/corne-keyboard-firmware

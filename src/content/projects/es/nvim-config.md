@@ -2,7 +2,7 @@
 title: Configuración de Neovim
 summary: >-
   Cómo organizo mi configuración de Neovim con LazyVim y cargo los ajustes de cada servidor LSP desde su propio archivo.
-order: 3
+order: 4
 links:
   - label: Código en GitHub
     url: https://github.com/DerivadaDX/nvim-config

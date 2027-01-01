@@ -2,7 +2,7 @@
 title: Corne Keyboard Firmware
 summary: >-
   Mi configuración de QMK y Vial para el Corne, un teclado mecánico dividido de 42 teclas.
-order: 2
+order: 3
 links:
   - label: Código en GitHub
     url: https://github.com/DerivadaDX/corne-keyboard-firmware
