@@ -10,6 +10,7 @@ GitHub usa estas imágenes al compartir el enlace de un repositorio. Cada PNG mi
 | [corne-keyboard-firmware](https://github.com/DerivadaDX/corne-keyboard-firmware)                                     | [corne-keyboard-firmware.png](corne-keyboard-firmware.png) |
 | [nvim-config](https://github.com/DerivadaDX/nvim-config)                                                             | [nvim-config.png](nvim-config.png)                         |
 | [derivadadx.github.io](https://github.com/DerivadaDX/derivadadx.github.io)                                           | [personal-website.png](personal-website.png)               |
+| [adivinar-el-numero](https://github.com/DerivadaDX/adivinar-el-numero)                                               | [adivinar-el-numero.png](adivinar-el-numero.png)           |
 
 ## Regenerar las imágenes
 

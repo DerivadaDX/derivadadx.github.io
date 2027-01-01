@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -62 520 396">
+  <defs>
+    <rect id="digit" width="52" height="52" rx="11" stroke="#283646" stroke-width="2.5"/>
+    <circle id="hint" r="10.5" stroke="#283646" stroke-width="2.5"/>
+    <pattern id="paper" x="40" y="26" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#dbe1e9" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <g stroke="#283646" stroke-width="3">
+    <rect x="47" y="34" width="424" height="260" rx="18" fill="#c2ccda"/>
+    <rect x="40" y="26" width="424" height="260" rx="18" fill="#f5f7fa"/>
+    <rect x="40" y="26" width="424" height="260" rx="18" fill="url(#paper)"/>
+  </g>
+  <g transform="translate(66 46)">
+    <g fill="white">
+      <use href="#digit"/><use href="#digit" x="60"/><use href="#digit" x="120"/><use href="#digit" x="180"/>
+    </g>
+    <g font-family="NCM, serif" font-weight="700" font-size="34" fill="#283646" text-anchor="middle">
+      <text x="26" y="37">4</text><text x="86" y="37">9</text><text x="146" y="37">5</text><text x="206" y="37">1</text>
+    </g>
+    <use href="#hint" x="273" y="26" fill="#399e96"/><use href="#hint" x="304" y="26" fill="#f2b84b"/><use href="#hint" x="335" y="26" fill="#f2b84b"/><use href="#hint" x="366" y="26" fill="white"/>
+  </g>
+  <g transform="translate(66 130)">
+    <g fill="white">
+      <use href="#digit"/><use href="#digit" x="60"/><use href="#digit" x="120"/><use href="#digit" x="180"/>
+    </g>
+    <g font-family="NCM, serif" font-weight="700" font-size="34" fill="#283646" text-anchor="middle">
+      <text x="26" y="37">5</text><text x="86" y="37">0</text><text x="146" y="37">9</text><text x="206" y="37">4</text>
+    </g>
+    <use href="#hint" x="273" y="26" fill="#399e96"/><use href="#hint" x="304" y="26" fill="#399e96"/><use href="#hint" x="335" y="26" fill="#f2b84b"/><use href="#hint" x="366" y="26" fill="#f2b84b"/>
+  </g>
+  <g transform="translate(66 214)">
+    <g fill="#acdcd7">
+      <use href="#digit"/><use href="#digit" x="60"/><use href="#digit" x="120"/><use href="#digit" x="180"/>
+    </g>
+    <g font-family="NCM, serif" font-weight="700" font-size="34" fill="#283646" text-anchor="middle">
+      <text x="26" y="37">5</text><text x="86" y="37">9</text><text x="146" y="37">0</text><text x="206" y="37">4</text>
+    </g>
+    <use href="#hint" x="273" y="26" fill="#399e96"/><use href="#hint" x="304" y="26" fill="#399e96"/><use href="#hint" x="335" y="26" fill="#399e96"/><use href="#hint" x="366" y="26" fill="#399e96"/>
+  </g>
+</svg>

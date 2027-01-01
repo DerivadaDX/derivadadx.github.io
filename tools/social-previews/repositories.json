@@ -28,5 +28,10 @@
     "title": "derivadadx.com",
     "description": "My software projects and research on fair division.",
     "illustration": "personal-website.svg"
+  },
+  "adivinar-el-numero": {
+    "title": "Adivinar el número",
+    "description": "An Android game about working out a four-digit number from the clues you get.",
+    "illustration": "adivinar-el-numero.svg"
   }
 }
