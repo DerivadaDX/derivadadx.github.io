@@ -2,7 +2,7 @@
 title: Neovim Configuration
 summary: >-
   How I organize my Neovim setup with LazyVim and load each language server’s settings from its own Lua file.
-order: 3
+order: 4
 links:
   - label: Code on GitHub
     url: https://github.com/DerivadaDX/nvim-config

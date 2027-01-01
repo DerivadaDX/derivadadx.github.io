@@ -2,7 +2,7 @@
 title: Browser Homepage
 summary: >-
   A start page for my desktop browser where I organize shortcuts on a customizable grid.
-order: 4
+order: 5
 links:
   - label: Code on GitHub
     url: https://github.com/DerivadaDX/browser-homepage

@@ -2,7 +2,7 @@
 title: Browser Homepage
 summary: >-
   Una página de inicio para mi navegador de escritorio donde organizo los accesos directos en una grilla personalizable.
-order: 4
+order: 5
 links:
   - label: Código en GitHub
     url: https://github.com/DerivadaDX/browser-homepage
